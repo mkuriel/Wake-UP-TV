@@ -1,0 +1,55 @@
+name: Publish Wake UP TV bumpers
+on:
+  push:
+    branches: [main]
+    paths: ['.release-staging/publish.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-bumpers
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and prepare release assets
+        run: |
+          python3 - <<'PY'
+          import json,base64,hashlib,pathlib,re
+          root=pathlib.Path('.release-staging')
+          config=json.loads((root/'publish.json').read_text())
+          assert re.fullmatch(r'bumpers-[A-Za-z0-9._-]+',config['tag'])
+          output=pathlib.Path('release-assets');output.mkdir(exist_ok=True)
+          for item in config['items']:
+              name=item['name']
+              assert re.fullmatch(r'[A-Za-z0-9_-]+\.mp4',name)
+              data=base64.b64decode((root/(name+'.b64')).read_bytes(),validate=True)
+              assert len(data)==item['size'] and hashlib.sha256(data).hexdigest()==item['sha256']
+              (output/name).write_bytes(data)
+          manifest={'version':config['tag'],'items':[{**v,'url':f'https://github.com/{config["repository"]}/releases/download/{config["tag"]}/{v["name"]}'} for v in config['items']]}
+          (output/'bumpers.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+          pathlib.Path('release-tag.txt').write_text(config['tag'])
+          PY
+      - name: Publish media release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag=$(cat release-tag.txt)
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" release-assets/* --clobber
+          else
+            gh release create "$tag" release-assets/* --title "Wake UP TV · cuñas" --notes "Cuñas H.264 a 720p para descarga y reproducción local en Wake UP TV."
+          fi
+      - name: Activate catalogue and remove temporary upload files
+        run: |
+          cp release-assets/bumpers.json bumpers.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add bumpers.json
+          git rm -r -- .release-staging
+          git commit -m 'Publish downloadable bumper catalogue and remove upload staging'
+          git pull --rebase origin main
+          git push origin HEAD:main
+
