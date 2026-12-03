@@ -1,0 +1,50 @@
+{
+  "version": "bumpers-2026-12-03",
+  "items": [
+    {
+      "id": "channel_bumper",
+      "name": "channel_bumper.mp4",
+      "size": 3691323,
+      "sha256": "c7870834a91a5f05481c856a84da27fe277433b1f48c1b668216fef0bcf88149",
+      "durationSeconds": 15,
+      "label": "channel bumper",
+      "url": "https://github.com/mkuriel/Wake-UP-TV/releases/download/bumpers-2026-12-03/channel_bumper.mp4"
+    },
+    {
+      "id": "channel_bumper_dedo_ljs",
+      "name": "channel_bumper_dedo_ljs.mp4",
+      "size": 1638381,
+      "sha256": "3edb33149827403cd47fbdf065f141e2320494714a73399ed3dc2c4c7df9c525",
+      "durationSeconds": 10,
+      "label": "channel bumper dedo ljs",
+      "url": "https://github.com/mkuriel/Wake-UP-TV/releases/download/bumpers-2026-12-03/channel_bumper_dedo_ljs.mp4"
+    },
+    {
+      "id": "channel_bumper_logo",
+      "name": "channel_bumper_logo.mp4",
+      "size": 1461022,
+      "sha256": "c9b3d2027aa0bbd29966e1e8e91c4f1042bde1649584580695ed8aa685b8d883",
+      "durationSeconds": 10,
+      "label": "channel bumper logo",
+      "url": "https://github.com/mkuriel/Wake-UP-TV/releases/download/bumpers-2026-12-03/channel_bumper_logo.mp4"
+    },
+    {
+      "id": "channel_bumper_wake",
+      "name": "channel_bumper_wake.mp4",
+      "size": 1823395,
+      "sha256": "a1cd3c14168190127eba5c42e76e3bc15b2bd972f0135569f382fb15d6170923",
+      "durationSeconds": 10,
+      "label": "channel bumper wake",
+      "url": "https://github.com/mkuriel/Wake-UP-TV/releases/download/bumpers-2026-12-03/channel_bumper_wake.mp4"
+    },
+    {
+      "id": "channel_bumper_wake_up",
+      "name": "channel_bumper_wake_up.mp4",
+      "size": 1903367,
+      "sha256": "a58f32d6074e7014b750d7d6508f72aaa189829df99277905132835f1621e4ec",
+      "durationSeconds": 10,
+      "label": "channel bumper wake up",
+      "url": "https://github.com/mkuriel/Wake-UP-TV/releases/download/bumpers-2026-12-03/channel_bumper_wake_up.mp4"
+    }
+  ]
+}
