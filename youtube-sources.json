@@ -1,0 +1,5458 @@
+{
+  "updatedAt": "2026-12-03T01:13:28.108904+00:00",
+  "refreshDays": 10,
+  "timezone": "Europe/Madrid",
+  "festivals": [
+    {
+      "name": "Tomorrowland",
+      "country": "Internacional",
+      "channelId": "UCsN8M73DMWa8SPp5o_0IAQQ",
+      "channel": "Tomorrowland",
+      "url": "https://www.youtube.com/channel/UCsN8M73DMWa8SPp5o_0IAQQ",
+      "videos": 47,
+      "aftermovies": [
+        {
+          "videoId": "k5yQBhDnrvM",
+          "title": "Tomorrowland Belgium 2026 | Official Aftermovie",
+          "channel": "Tomorrowland",
+          "durationSeconds": 1303,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-07-30T13:00:06Z"
+        },
+        {
+          "videoId": "ryIz5jiT6Pc",
+          "title": "Tomorrowland Belgium 2025 l Official Aftermovie",
+          "channel": "Tomorrowland",
+          "durationSeconds": 1009,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-07-29T15:00:07Z"
+        },
+        {
+          "videoId": "1zcTFxuG-II",
+          "title": "Tomorrowland Winter 2025 | Official Aftermovie",
+          "channel": "Tomorrowland",
+          "durationSeconds": 385,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-04-23T12:59:31Z"
+        },
+        {
+          "videoId": "JCf3cx9edOI",
+          "title": "Tomorrowland Brasil 2025 | Aftermovie",
+          "channel": "Tomorrowland",
+          "durationSeconds": 573,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-11-13T16:00:06Z"
+        },
+        {
+          "videoId": "JCf3cx9edOI",
+          "title": "Tomorrowland Brasil 2025 | Aftermovie",
+          "channel": "Tomorrowland",
+          "durationSeconds": 573,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-11-13T16:00:06Z"
+        }
+      ]
+    },
+    {
+      "name": "UMF TV",
+      "country": "Internacional",
+      "channelId": "UCX9fOfRkHANZM8iFWhMSpNg",
+      "channel": "UMF TV",
+      "url": "https://www.youtube.com/channel/UCX9fOfRkHANZM8iFWhMSpNg",
+      "videos": 45,
+      "aftermovies": [
+        {
+          "videoId": "CPjoU45Mq0s",
+          "title": "ULTRA AUSTRALIA 2026 - Official Aftermovie",
+          "channel": "UMF TV",
+          "durationSeconds": 178,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-11-04T23:33:36Z"
+        },
+        {
+          "videoId": "xkup8fS3rRI",
+          "title": "ULTRA NEW ZEALAND 2026 - Official Aftermovie",
+          "channel": "UMF TV",
+          "durationSeconds": 192,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-11-03T06:00:10Z"
+        },
+        {
+          "videoId": "5P_YjPkfiiU",
+          "title": "ULTRA SOUTH AFRICA 2026 - Official Aftermovie",
+          "channel": "UMF TV",
+          "durationSeconds": 275,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-10-28T14:00:09Z"
+        },
+        {
+          "videoId": "4GjztNT2bRE",
+          "title": "ULTRA MIAMI 2026 - SYNCHRONICITY (Official Aftermovie)",
+          "channel": "UMF TV",
+          "durationSeconds": 1099,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-09-08T12:50:14Z"
+        },
+        {
+          "videoId": "Mehb-hSsXDo",
+          "title": "ULTRA TAIWAN 2025 - Official Aftermovie",
+          "channel": "UMF TV",
+          "durationSeconds": 228,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-07-23T04:00:06Z"
+        },
+        {
+          "videoId": "jSbfgdwpRd8",
+          "title": "ULTRA JAPAN 2025 - Official Aftermovie",
+          "channel": "UMF TV",
+          "durationSeconds": 333,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-04-02T09:04:05Z"
+        },
+        {
+          "videoId": "5eDxz3cLyHw",
+          "title": "ULTRA MIAMI 2025 - INTO HYPERSPACE (Official Aftermovie)",
+          "channel": "UMF TV",
+          "durationSeconds": 851,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-09-23T15:00:07Z"
+        }
+      ]
+    },
+    {
+      "name": "AquasellaChannel",
+      "country": "Internacional",
+      "channelId": "UCyLkz3VRMpmvR1F4bHZMERQ",
+      "channel": "AquasellaChannel",
+      "url": "https://www.youtube.com/channel/UCyLkz3VRMpmvR1F4bHZMERQ",
+      "videos": 10,
+      "aftermovies": [
+        {
+          "videoId": "VBmmNCP2Cds",
+          "title": "AFTERMOVIE 2026",
+          "channel": "AquasellaChannel",
+          "durationSeconds": 299,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-10-26T18:44:13Z"
+        },
+        {
+          "videoId": "sidOukngdlg",
+          "title": "Aftermovie Aquasella 2025 - 28 Edition",
+          "channel": "AquasellaChannel",
+          "durationSeconds": 275,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-10-15T09:59:04Z"
+        }
+      ]
+    },
+    {
+      "name": "Creamfields Official Page",
+      "country": "Internacional",
+      "channelId": "UC7RZ3YtxzlR61_3kfjdolAA",
+      "channel": "Creamfields Official Page",
+      "url": "https://www.youtube.com/channel/UC7RZ3YtxzlR61_3kfjdolAA",
+      "videos": 16,
+      "aftermovies": [
+        {
+          "videoId": "xXiuKGVUMCo",
+          "title": "The Official Aftermovie for CF2026 🔥 What a weekend from start to finish- music, memories & YOU!",
+          "channel": "Creamfields Official Page",
+          "durationSeconds": 172,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-10-28T12:30:01Z"
+        },
+        {
+          "videoId": "7R2Fg_MbqgE",
+          "title": "The Official Aftermovie for Rockstar Energy presents Creamfields 2025! 🔥",
+          "channel": "Creamfields Official Page",
+          "durationSeconds": 201,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-10-24T11:30:06Z"
+        },
+        {
+          "videoId": "hFfMa0Rr_bc",
+          "title": "Creamfields Chile 2024 Aftermovie",
+          "channel": "Creamfields Official Page",
+          "durationSeconds": 234,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-03-08T11:00:54Z"
+        }
+      ]
+    },
+    {
+      "name": "Dominator",
+      "country": "Internacional",
+      "channelId": "UCtDZAOT4YUUrPO0LR0qHLHg",
+      "channel": "Dominator",
+      "url": "https://www.youtube.com/channel/UCtDZAOT4YUUrPO0LR0qHLHg",
+      "videos": 38,
+      "aftermovies": [
+        {
+          "videoId": "3z75XIM4oeA",
+          "title": "Dominator 2026 - Fatal Fortune | Official Aftermovie",
+          "channel": "Dominator",
+          "durationSeconds": 327,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-11-05T16:00:09Z"
+        },
+        {
+          "videoId": "VyFoztHR-04",
+          "title": "Dominator 2025 - 20 Years of Hardcore Domination | The Saturday Endshow",
+          "channel": "Dominator",
+          "durationSeconds": 971,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-07-25T14:00:07Z"
+        }
+      ]
+    },
+    {
+      "name": "MONEGROS DESERT FESTIVAL",
+      "country": "Internacional",
+      "channelId": "UCqf41niOWWQvQ1vKDb5Puww",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "url": "https://www.youtube.com/channel/UCqf41niOWWQvQ1vKDb5Puww",
+      "videos": 15,
+      "aftermovies": [
+        {
+          "videoId": "K7jIKyOJy0o",
+          "title": "MONEGROS DESERT FESTIVAL 2025: THE AFTERMOVIE",
+          "channel": "MONEGROS DESERT FESTIVAL",
+          "durationSeconds": 338,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-11-03T15:44:07Z"
+        }
+      ]
+    },
+    {
+      "name": "Medusa Festival",
+      "country": "Internacional",
+      "channelId": "UCfJi5u6L-9O6s9VJWSif-YQ",
+      "channel": "Medusa Festival",
+      "url": "https://www.youtube.com/channel/UCfJi5u6L-9O6s9VJWSif-YQ",
+      "videos": 31,
+      "aftermovies": [
+        {
+          "videoId": "uhrBXpal2iY",
+          "title": "This is Love too - Oficial Aftermovie Medusa 2026",
+          "channel": "Medusa Festival",
+          "durationSeconds": 169,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-11-16T11:07:32Z"
+        },
+        {
+          "videoId": "gsZvgQNoLbw",
+          "title": "MARCHICA X MEDUSA  | AFTERMOVIE COMPLETO",
+          "channel": "Medusa Festival",
+          "durationSeconds": 258,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-02-10T14:25:58Z"
+        }
+      ]
+    },
+    {
+      "name": "Primer Music Festival",
+      "country": "Grecia",
+      "channelId": "UCiQHZ1AD2ZEVKqIYvwTioYA",
+      "channel": "Primer Music Festival",
+      "url": "https://www.youtube.com/channel/UCiQHZ1AD2ZEVKqIYvwTioYA",
+      "videos": 9,
+      "aftermovies": [
+        {
+          "videoId": "xwhEJzL85-8",
+          "title": "Primer Music Festival 2025 | Official Aftermovie",
+          "channel": "Primer Music Festival",
+          "durationSeconds": 343,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-03-29T13:09:33Z"
+        },
+        {
+          "videoId": "ZkgHZfMar6I",
+          "title": "Primer Music Festival 2024 | Official Aftermovie",
+          "channel": "Primer Music Festival",
+          "durationSeconds": 332,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-03-04T13:00:26Z"
+        }
+      ]
+    },
+    {
+      "name": "Soundscape / LifePark",
+      "country": "Turquía",
+      "channelId": "UClZrgl5aSmOcl7p4sovVebQ",
+      "channel": "LifePark İstanbul",
+      "url": "https://www.youtube.com/channel/UClZrgl5aSmOcl7p4sovVebQ",
+      "videos": 2,
+      "aftermovies": [
+        {
+          "videoId": "33ovC4yacro",
+          "title": "Soundscape Festival 2025 | Life Park İstanbul | Official Aftermovie (Chapter V)",
+          "channel": "LifePark İstanbul",
+          "durationSeconds": 39,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-10-07T10:58:19Z"
+        },
+        {
+          "videoId": "ck1ieC56AJA",
+          "title": "Soundscape Festival 2026 | Official Aftermovie | Chapter VI • Istanbul",
+          "channel": "LifePark İstanbul",
+          "durationSeconds": 174,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-09-17T09:11:08Z"
+        }
+      ]
+    },
+    {
+      "name": "Universo Paralello",
+      "country": "Brasil",
+      "channelId": "UC624crEZpUTzTeyp8fX61gA",
+      "channel": "Universo Paralello Festival",
+      "url": "https://www.youtube.com/channel/UC624crEZpUTzTeyp8fX61gA",
+      "videos": 5,
+      "aftermovies": []
+    },
+    {
+      "name": "Delta Festival",
+      "country": "Francia",
+      "channelId": "UCTDEXfkgQwOHDeNCsF6Gmvw",
+      "channel": "Delta Festival",
+      "url": "https://www.youtube.com/channel/UCTDEXfkgQwOHDeNCsF6Gmvw",
+      "videos": 15,
+      "aftermovies": [
+        {
+          "videoId": "oA3cwCDh6wE",
+          "title": "Aftermovie Delta Festival 2025 - Marseille City",
+          "channel": "Delta Festival",
+          "durationSeconds": 476,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-11-03T10:28:49Z"
+        },
+        {
+          "videoId": "Yg1Tsj0mPRg",
+          "title": "Monde Des Possibles 2024 - Aftermovie Officiel",
+          "channel": "Delta Festival",
+          "durationSeconds": 192,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-03-17T10:25:22Z"
+        }
+      ]
+    },
+    {
+      "name": "Château Perché",
+      "country": "Francia",
+      "channelId": "UCTjVZKpPhqbsWlxpxDDbPlg",
+      "channel": "Perchépolis",
+      "url": "https://www.youtube.com/channel/UCTjVZKpPhqbsWlxpxDDbPlg",
+      "videos": 15,
+      "aftermovies": [
+        {
+          "videoId": "Tms381S6WnY",
+          "title": "Château Perché 2025 - Aftermovie",
+          "channel": "Perchépolis",
+          "durationSeconds": 300,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-09-28T16:00:58Z"
+        }
+      ]
+    },
+    {
+      "name": "Kappa FuturFestival",
+      "country": "Italia",
+      "channelId": "UCzpoPAOGX_7Z4FsRjgWBGQQ",
+      "channel": "Kappa FuturFestival",
+      "url": "https://www.youtube.com/channel/UCzpoPAOGX_7Z4FsRjgWBGQQ",
+      "videos": 27,
+      "aftermovies": [
+        {
+          "videoId": "z5M1rBI0gzI",
+          "title": "Nostalgia del Futuro II - Kappa FuturFestival Aftermovie 2026",
+          "channel": "Kappa FuturFestival",
+          "durationSeconds": 470,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-10-22T15:30:30Z"
+        }
+      ]
+    },
+    {
+      "name": "NEOPOP",
+      "country": "Portugal",
+      "channelId": "UCaSFVGUM1WM9QA4tqsf8rHw",
+      "channel": "NEOPOP Festival",
+      "url": "https://www.youtube.com/channel/UCaSFVGUM1WM9QA4tqsf8rHw",
+      "videos": 23,
+      "aftermovies": [
+        {
+          "videoId": "y4XCDWC4a2U",
+          "title": "NEOPOP Festival 2025 _ Official Aftermovie",
+          "channel": "NEOPOP Festival",
+          "durationSeconds": 127,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-11-03T18:21:08Z"
+        }
+      ]
+    },
+    {
+      "name": "Boom Festival",
+      "country": "Portugal",
+      "channelId": "UCPPCFgfts3yiPatg-pxQcIw",
+      "channel": "Boom Festival Official Page",
+      "url": "https://www.youtube.com/channel/UCPPCFgfts3yiPatg-pxQcIw",
+      "videos": 21,
+      "aftermovies": [
+        {
+          "videoId": "cx5003xb6Xo",
+          "title": "Boom Festival 2025: Music",
+          "channel": "Boom Festival Official Page",
+          "durationSeconds": 241,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-02-01T13:18:48Z"
+        }
+      ]
+    },
+    {
+      "name": "Glitch Festival",
+      "country": "Malta",
+      "channelId": "UC2iZqhdSdE3RdDgxgHJXcTA",
+      "channel": "Glitch Festival",
+      "url": "https://www.youtube.com/channel/UC2iZqhdSdE3RdDgxgHJXcTA",
+      "videos": 13,
+      "aftermovies": [
+        {
+          "videoId": "gdZ2amRPcJI",
+          "title": "Glitch Festival 2026 official aftermovie",
+          "channel": "Glitch Festival",
+          "durationSeconds": 182,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-10-19T09:58:38Z"
+        },
+        {
+          "videoId": "yFrLAbmO_E4",
+          "title": "Glitch Festival 2025 official aftermovie",
+          "channel": "Glitch Festival",
+          "durationSeconds": 195,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-10-15T09:00:06Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "videoId": "k5yQBhDnrvM",
+      "title": "Tomorrowland Belgium 2026 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1303,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-30T13:00:06Z"
+    },
+    {
+      "videoId": "AtdnWYqbMwc",
+      "title": "Tomorrowland Belgium 2016 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1388,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-08-05T12:01:18Z"
+    },
+    {
+      "videoId": "DCGKemPaScw",
+      "title": "Boris Brejcha WE2 | Tomorrowland 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3453,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-29T15:00:14Z"
+    },
+    {
+      "videoId": "mWvdsMwnGmM",
+      "title": "Charlotte de Witte | Tomorrowland Belgium 2018",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3348,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-07-20T22:46:18Z"
+    },
+    {
+      "videoId": "UWb5Qc-fBvk",
+      "title": "Tomorrowland 2012 | official aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1200,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-09-10T12:59:18Z"
+    },
+    {
+      "videoId": "NtDG-Cnj-pw",
+      "title": "Tomorrowland 2014 | official aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1969,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-09-16T14:00:10Z"
+    },
+    {
+      "videoId": "HkyVTxH2fIM",
+      "title": "Tomorrowland Belgium 2018 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1385,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-07-31T16:55:26Z"
+    },
+    {
+      "videoId": "ryIz5jiT6Pc",
+      "title": "Tomorrowland Belgium 2025 l Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1009,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:00:07Z"
+    },
+    {
+      "videoId": "NsBiI-LyVm4",
+      "title": "Paul Kalkbrenner | Tomorrowland 2023",
+      "channel": "Tomorrowland",
+      "durationSeconds": 7079,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-07-31T15:00:30Z"
+    },
+    {
+      "videoId": "gvgSJ1-eTcc",
+      "title": "Tomorrowland 2015 | Solomun",
+      "channel": "Tomorrowland",
+      "durationSeconds": 5464,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-08-10T10:05:39Z"
+    },
+    {
+      "videoId": "MHTXEACrjFM",
+      "title": "Paul Kalkbrenner | Tomorrowland Belgium 2018 W2",
+      "channel": "Tomorrowland",
+      "durationSeconds": 9617,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-07-28T09:11:02Z"
+    },
+    {
+      "videoId": "hKPNFBxbXJE",
+      "title": "Paul Kalkbrenner at Mainstage | Tomorrowland Winter 2022",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3639,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-03-28T09:19:45Z"
+    },
+    {
+      "videoId": "M7CdTAiaLes",
+      "title": "Tomorrowland 2011 | official aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 828,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2011-08-29T15:38:49Z"
+    },
+    {
+      "videoId": "HuAxVfZasUk",
+      "title": "Tomorrowland 2015 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1153,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-09-15T18:34:03Z"
+    },
+    {
+      "videoId": "cUhPA5qIxDQ",
+      "title": "Tomorrowland 2013 | official aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 2000,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-09-11T18:00:00Z"
+    },
+    {
+      "videoId": "t-3ErVKHgl4",
+      "title": "Tomorrowland Belgium 2023 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1380,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-11-02T14:00:12Z"
+    },
+    {
+      "videoId": "GKU-cL-heOg",
+      "title": "Symphony Of Unity | Tomorrowland 2023",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3394,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-08-04T07:30:19Z"
+    },
+    {
+      "videoId": "uB5e-6jR7YA",
+      "title": "MATTN | Tomorrowland Winter 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3450,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-03-25T16:00:43Z"
+    },
+    {
+      "videoId": "1zcTFxuG-II",
+      "title": "Tomorrowland Winter 2025 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 385,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-04-23T12:59:31Z"
+    },
+    {
+      "videoId": "V19eCd8Odo8",
+      "title": "Artbat WE2 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 5287,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-31T15:01:00Z"
+    },
+    {
+      "videoId": "Zdgz66W0yLg",
+      "title": "Solomun WE2 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 8574,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:01:00Z"
+    },
+    {
+      "videoId": "Pn8agAhH38U",
+      "title": "NOVAH WE2 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3677,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:00:46Z"
+    },
+    {
+      "videoId": "yPCOu0-JKJo",
+      "title": "Indira Paganotto | Tomorrowland 2023",
+      "channel": "Tomorrowland",
+      "durationSeconds": 7174,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-07-31T15:00:50Z"
+    },
+    {
+      "videoId": "ERAvAeFXXos",
+      "title": "Mahmut Orhan WE1 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 5039,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:00:31Z"
+    },
+    {
+      "videoId": "LbHM-cSSn74",
+      "title": "Charlotte de Witte | Tomorrowland Brasil 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 4051,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-16T06:36:39Z"
+    },
+    {
+      "videoId": "3saqmxwCQdo",
+      "title": "Tomorrowland Belgium 2017 | Yellow Claw",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3582,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-07-23T18:54:10Z"
+    },
+    {
+      "videoId": "9436P-E461Q",
+      "title": "Sara Landry WE2 | Tomorrowland 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3800,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-29T15:00:11Z"
+    },
+    {
+      "videoId": "LQn5QvrZP5s",
+      "title": "Armin van Buuren | Tomorrowland 2023",
+      "channel": "Tomorrowland",
+      "durationSeconds": 10971,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-08-01T22:20:51Z"
+    },
+    {
+      "videoId": "zMW5SQPS1cY",
+      "title": "I Hate Models WE1 | Tomorrowland 2026",
+      "channel": "Tomorrowland",
+      "durationSeconds": 5426,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-28T15:00:29Z"
+    },
+    {
+      "videoId": "zHAUZ02aCwo",
+      "title": "Alok WE2 | Tomorrowland 2026",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3650,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-28T15:00:12Z"
+    },
+    {
+      "videoId": "XOA30K5uo5w",
+      "title": "Vintage Culture | Tomorrowland Winter 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3545,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-03-25T16:00:22Z"
+    },
+    {
+      "videoId": "Wp2ZDKoU_-4",
+      "title": "Charlotte de Witte | Tomorrowland Winter 2026",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3620,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-03-30T15:00:40Z"
+    },
+    {
+      "videoId": "72jk3iwcyRA",
+      "title": "Tomorrowland Belgium 2017 | Martin Solveig",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3507,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-07-29T07:29:36Z"
+    },
+    {
+      "videoId": "tg_QLGpes0k",
+      "title": "Armin van Buuren WE2 | Tomorrowland 2026",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3741,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-28T15:00:26Z"
+    },
+    {
+      "videoId": "l9WGjoizrbY",
+      "title": "Tomorrowland presents One Year Movie - 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 2824,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-27T17:00:06Z"
+    },
+    {
+      "videoId": "tmGoxysWyEg",
+      "title": "Tomorrowland presents: Our Story 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 10354,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-11-05T14:00:55Z"
+    },
+    {
+      "videoId": "j2SXyRpLIkQ",
+      "title": "Tomorrowland Brasil 2023 l Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 513,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-12-18T15:00:09Z"
+    },
+    {
+      "videoId": "IeMP-v11pws",
+      "title": "Axwell | Tomorrowland Brasil 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3649,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-15T15:00:28Z"
+    },
+    {
+      "videoId": "ZoWfZVVePww",
+      "title": "Paul Kalkbrenner | Tomorrowland Brasil 2023",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3593,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-10-18T16:00:33Z"
+    },
+    {
+      "videoId": "_gYlekjS6Nc",
+      "title": "Symphony of Unity | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3342,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-24T14:00:07Z"
+    },
+    {
+      "videoId": "5lY_poeY_PA",
+      "title": "Argy presents NEWORLD WE1 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 5410,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:00:11Z"
+    },
+    {
+      "videoId": "NqX1Fn6MBf0",
+      "title": "Hugel WE2 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 5230,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:00:40Z"
+    },
+    {
+      "videoId": "__6eaOzFYK0",
+      "title": "Anyma B2B Solomun WE2 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 10881,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:42:35Z"
+    },
+    {
+      "videoId": "JH0tXHFmkS8",
+      "title": "Hugel WE2 | Tomorrowland 2026",
+      "channel": "Tomorrowland",
+      "durationSeconds": 5408,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-28T15:00:08Z"
+    },
+    {
+      "videoId": "acExYGsV2SU",
+      "title": "Dimitri Vegas – Live at Tomorrowland 2025 Mainstage (VINYL ONLY) (Full HD)",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3523,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-05T15:00:02Z"
+    },
+    {
+      "videoId": "JCf3cx9edOI",
+      "title": "Tomorrowland Brasil 2025 | Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 573,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-13T16:00:06Z"
+    },
+    {
+      "videoId": "CPjoU45Mq0s",
+      "title": "ULTRA AUSTRALIA 2026 - Official Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 178,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-04T23:33:36Z"
+    },
+    {
+      "videoId": "xkup8fS3rRI",
+      "title": "ULTRA NEW ZEALAND 2026 - Official Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 192,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-03T06:00:10Z"
+    },
+    {
+      "videoId": "5P_YjPkfiiU",
+      "title": "ULTRA SOUTH AFRICA 2026 - Official Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 275,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-28T14:00:09Z"
+    },
+    {
+      "videoId": "4GjztNT2bRE",
+      "title": "ULTRA MIAMI 2026 - SYNCHRONICITY (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 1099,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-08T12:50:14Z"
+    },
+    {
+      "videoId": "Mehb-hSsXDo",
+      "title": "ULTRA TAIWAN 2025 - Official Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 228,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-23T04:00:06Z"
+    },
+    {
+      "videoId": "jSbfgdwpRd8",
+      "title": "ULTRA JAPAN 2025 - Official Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 333,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-02T09:04:05Z"
+    },
+    {
+      "videoId": "3TlJWoM69ww",
+      "title": "RELIVE ULTRA MIAMI 2012 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 867,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-10-15T16:13:47Z"
+    },
+    {
+      "videoId": "caYdSWljo1g",
+      "title": "RELIVE ULTRA MIAMI 2013 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 1021,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-09-03T16:25:23Z"
+    },
+    {
+      "videoId": "iaDFo7hbCKs",
+      "title": "JACK Ü CLOSING ULTRA MUSIC FESTIVAL MIAMI 2015",
+      "channel": "UMF TV",
+      "durationSeconds": 1245,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-03-30T06:35:57Z"
+    },
+    {
+      "videoId": "F0xoBUDUYyo",
+      "title": "RELIVE ULTRA MIAMI 2015 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 852,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-09-28T16:58:49Z"
+    },
+    {
+      "videoId": "es9m6LFK6DI",
+      "title": "ULTRA MIAMI 2018 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 866,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-09-24T20:08:25Z"
+    },
+    {
+      "videoId": "p6N-ad52Z60",
+      "title": "Ultra Miami 2017 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 914,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-09-25T17:01:03Z"
+    },
+    {
+      "videoId": "7nGjmPIh0w4",
+      "title": "UNITED WE DANCE (Ultra Miami 2014 - Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 953,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-09-29T16:56:12Z"
+    },
+    {
+      "videoId": "nNe4RUHpLWI",
+      "title": "ULTRA MIAMI 2019 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 881,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-09-23T17:00:10Z"
+    },
+    {
+      "videoId": "cvFdFAr_7po",
+      "title": "Ultra Miami 2016 Aftermovie (4K)",
+      "channel": "UMF TV",
+      "durationSeconds": 929,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-10-04T03:55:16Z"
+    },
+    {
+      "videoId": "Rq_KorKljqw",
+      "title": "RELIVE ULTRA EUROPE 2013 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 547,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-11-12T11:00:02Z"
+    },
+    {
+      "videoId": "wW9uBeGQRyo",
+      "title": "RELIVE ULTRA EUROPE 2014 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 577,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-11-20T15:25:17Z"
+    },
+    {
+      "videoId": "OQu28Gjkq04",
+      "title": "ULTRA MIAMI 2023 - VICE CITY (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 973,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-09-19T21:02:32Z"
+    },
+    {
+      "videoId": "qKH9DpPNCrM",
+      "title": "RELIVE ULTRA EUROPE 2015 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 550,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-01-21T17:30:56Z"
+    },
+    {
+      "videoId": "pPEv_hY_paA",
+      "title": "ULTRA WORLDWIDE 2015 - 4K Aftermovie Yearmix",
+      "channel": "UMF TV",
+      "durationSeconds": 3791,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-06-15T16:12:44Z"
+    },
+    {
+      "videoId": "IZbL1e2OcFU",
+      "title": "ULTRA EUROPE 2017 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 584,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-12-04T12:59:47Z"
+    },
+    {
+      "videoId": "5eDxz3cLyHw",
+      "title": "ULTRA MIAMI 2025 - INTO HYPERSPACE (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 851,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-23T15:00:07Z"
+    },
+    {
+      "videoId": "ZWZHu3bL21Y",
+      "title": "Ultra Europe 2016 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 699,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-02-02T13:21:05Z"
+    },
+    {
+      "videoId": "d6NSBUZBNXQ",
+      "title": "RELIVE ULTRA JAPAN 2014 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 455,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-03-09T09:30:01Z"
+    },
+    {
+      "videoId": "9SrppkZKnrM",
+      "title": "ULTRA MIAMI 2022 - For The People (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 656,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-09-26T18:00:12Z"
+    },
+    {
+      "videoId": "ktws5wrSAIo",
+      "title": "RELIVE ULTRA JAPAN 2015 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 470,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-03-05T10:30:00Z"
+    },
+    {
+      "videoId": "-aRhzJWS6Ps",
+      "title": "ULTRA MIAMI 2024 - Music is the answer (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 1060,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-17T15:00:07Z"
+    },
+    {
+      "videoId": "EIg2ljr3Tjs",
+      "title": "RELIVE ULTRA KOREA 2012 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 332,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-11-29T00:10:24Z"
+    },
+    {
+      "videoId": "MyITfFXYyh0",
+      "title": "Ultra Brasil 2016 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 457,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-02-20T21:48:10Z"
+    },
+    {
+      "videoId": "bzVu2J6UuJY",
+      "title": "RELIVE ULTRA BUENOS AIRES 2014 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 327,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-09-11T14:25:02Z"
+    },
+    {
+      "videoId": "5faxAW2nd4o",
+      "title": "RELIVE ULTRA KOREA 2013 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 277,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-10-31T00:58:15Z"
+    },
+    {
+      "videoId": "7ZUOkNrQpBo",
+      "title": "RELIVE ULTRA SOUTH AFRICA 2015 - Official 4K Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 339,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-06-18T09:00:01Z"
+    },
+    {
+      "videoId": "fYB1Ovpd0nc",
+      "title": "Ultra Japan 2016 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 542,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-03-17T12:58:48Z"
+    },
+    {
+      "videoId": "FZp6paQmCN0",
+      "title": "Ultra Singapore 2016 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 408,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-03-03T12:26:04Z"
+    },
+    {
+      "videoId": "hyk3xylAi3E",
+      "title": "Ultra Bali 2016 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 274,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-05-18T05:01:26Z"
+    },
+    {
+      "videoId": "Pj3zqkZROAc",
+      "title": "ULTRA WORLDWIDE 2017 - 4K Aftermovie Yearmix",
+      "channel": "UMF TV",
+      "durationSeconds": 4145,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-01-31T19:36:26Z"
+    },
+    {
+      "videoId": "GRzXHqv77Mo",
+      "title": "RELIVE ULTRA KOREA 2015 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 428,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-12-03T02:39:11Z"
+    },
+    {
+      "videoId": "OSAPhPBcKxs",
+      "title": "ULTRA EUROPE 2024 - Official Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 535,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-12T13:53:49Z"
+    },
+    {
+      "videoId": "0ljulHjN63w",
+      "title": "RELIVE ULTRA KOREA 2014 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 380,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-12-18T05:00:03Z"
+    },
+    {
+      "videoId": "jLeDqA-K15Y",
+      "title": "RELIVE ULTRA CHILE 2014 (Official Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 273,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-06-22T18:18:07Z"
+    },
+    {
+      "videoId": "LaitKMDbxe8",
+      "title": "ULTRA EUROPE 2019 - Official Aftermovie 4K",
+      "channel": "UMF TV",
+      "durationSeconds": 529,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-12-04T11:00:11Z"
+    },
+    {
+      "videoId": "2pQIkk--YyM",
+      "title": "ULTRA MEXICO 2017 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 413,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-07-25T15:00:02Z"
+    },
+    {
+      "videoId": "eRQNKx1sM3s",
+      "title": "ULTRA KOREA 2018 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 484,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-01-09T05:57:46Z"
+    },
+    {
+      "videoId": "Lpe3RHDTg5E",
+      "title": "ULTRA JAPAN 2017 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 478,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-04-26T01:55:13Z"
+    },
+    {
+      "videoId": "YexBIuZ9pik",
+      "title": "Ultra South Africa 2016 Aftermovie (4K)",
+      "channel": "UMF TV",
+      "durationSeconds": 481,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-08-01T10:30:43Z"
+    },
+    {
+      "videoId": "VBmmNCP2Cds",
+      "title": "AFTERMOVIE 2026",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 299,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-26T18:44:13Z"
+    },
+    {
+      "videoId": "j8Iigb2IIVs",
+      "title": "After Movie Festival Aquasella 17ª Edición - (2 y 3 Agosto 2013) - www.aquasella.com",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 311,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-10-29T19:35:17Z"
+    },
+    {
+      "videoId": "5mMeJdnSkF0",
+      "title": "AFTER MOVIE  - Aquasella 19ª Edición - (21, 22 y 23 Agosto 2015) - www.aquasella.com",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 358,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-10-23T17:19:21Z"
+    },
+    {
+      "videoId": "6Q-Btp0th4g",
+      "title": "After Movie Festival Aquasella 18ª Edición - (8 y 9 Agosto 2014) - www.aquasella.com",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 412,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-09-26T13:13:13Z"
+    },
+    {
+      "videoId": "-Jvc_8QAt0k",
+      "title": "After Movie Aquasella 2016 (21, 22, 23, 24 Julio) :: www.aquasella.com",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 369,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-10-04T08:59:48Z"
+    },
+    {
+      "videoId": "gHUtm04vaR8",
+      "title": "AFTER MOVIE AQUASELLA 2012",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 365,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-01-07T18:27:01Z"
+    },
+    {
+      "videoId": "ow3QlFSjAwk",
+      "title": "Aftermovie Aquasella 2022",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 245,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-10-31T09:19:40Z"
+    },
+    {
+      "videoId": "sT4lpLhzUYU",
+      "title": "Aftermovie Aquasella 26Ed. - 17_18_19_20 Agosto 2023",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 290,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-10-12T16:08:43Z"
+    },
+    {
+      "videoId": "mQy1o015Tgc",
+      "title": "Aftermovie Aquasella 2024 - 27 Edition",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 287,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-23T18:48:25Z"
+    },
+    {
+      "videoId": "sidOukngdlg",
+      "title": "Aftermovie Aquasella 2025 - 28 Edition",
+      "channel": "AquasellaChannel",
+      "durationSeconds": 275,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-15T09:59:04Z"
+    },
+    {
+      "videoId": "xXiuKGVUMCo",
+      "title": "The Official Aftermovie for CF2026 🔥 What a weekend from start to finish- music, memories & YOU!",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 172,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-28T12:30:01Z"
+    },
+    {
+      "videoId": "7R2Fg_MbqgE",
+      "title": "The Official Aftermovie for Rockstar Energy presents Creamfields 2025! 🔥",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 201,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-24T11:30:06Z"
+    },
+    {
+      "videoId": "hFfMa0Rr_bc",
+      "title": "Creamfields Chile 2024 Aftermovie",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 234,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-08T11:00:54Z"
+    },
+    {
+      "videoId": "j21s59X1Eew",
+      "title": "Creamfields TV 2013: Hardwell Highlights & Interview",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 642,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-08-29T15:16:10Z"
+    },
+    {
+      "videoId": "jGmupJkrylw",
+      "title": "Hannah Laing DJ Set | Rockstar Energy presents @creamfields 2025 | @beatportLive",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 5401,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-19T16:00:06Z"
+    },
+    {
+      "videoId": "MnU_IUfokp0",
+      "title": "Gorgon City DJ Set | Rockstar Energy presents ‪@creamfields‬ 2025 | ‪@beatport‬ Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 5305,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-03T17:00:05Z"
+    },
+    {
+      "videoId": "Ax5uKtCfqsU",
+      "title": "Alan Fitzpatrick Exclusive Lockdown Live Set",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 3636,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-04-03T18:00:11Z"
+    },
+    {
+      "videoId": "7BFc4bD-Tg4",
+      "title": "ARC Stage | cinch Presents Creamfields North | Day 2 | @Beatport Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 22253,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-08-27T22:36:47Z"
+    },
+    {
+      "videoId": "9kQNskyzjVI",
+      "title": "Patrick Topping B2B Gaskin DJ Set | Rockstar Energy presents ‪@creamfields‬ 2025 | ‪@beatport‬ Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 4635,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-10T17:00:06Z"
+    },
+    {
+      "videoId": "4biEeeu1dLA",
+      "title": "cinch presents Creamfields North 2022 Weekend Highlights",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 178,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-10-04T14:36:23Z"
+    },
+    {
+      "videoId": "IHPN8GcYubQ",
+      "title": "@MAXDEAN-OFC  DJ Set | Rockstar Energy presents ‪Creamfields‬ 2025 | ‪‪‪@beatport‬ Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 5401,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-05T17:00:28Z"
+    },
+    {
+      "videoId": "UxU8UCRY8NI",
+      "title": "@ClementineDouglasMusic  DJ Set | Rockstar Energy presents ‪@creamfields‬ 2025 | ‪‪@beatport‬ Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 2592,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-14T17:00:06Z"
+    },
+    {
+      "videoId": "JbcGjhsIqOw",
+      "title": "​@joshbakermusic  DJ Set | Rockstar Energy presents ‪Creamfields‬ 2025 | ‪‪@beatport  Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 5145,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-28T17:00:06Z"
+    },
+    {
+      "videoId": "BZQIbHv3bAw",
+      "title": "@elibrownbeats  DJ Set | Rockstar Energy presents ‪@creamfields‬ 2025 | ‪@beatport‬ Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 5249,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-17T16:00:06Z"
+    },
+    {
+      "videoId": "sn8dVoheESY",
+      "title": "​@dukedumont  DJ Set | Rockstar Energy presents ‪@creamfields‬ 2025 | ‪@beatport Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 5417,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-07T16:01:26Z"
+    },
+    {
+      "videoId": "UBqb6F7Jlho",
+      "title": "​@PeteTong  DJ Set | Rockstar Energy presents ‪Creamfields‬ 2025 | ‪‪‪@beatport Live",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 5454,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-01-02T17:00:52Z"
+    },
+    {
+      "videoId": "3z75XIM4oeA",
+      "title": "Dominator 2026 - Fatal Fortune | Official Aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 327,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-05T16:00:09Z"
+    },
+    {
+      "videoId": "-Tsnb6M1LVM",
+      "title": "Dominator Festival 2013 - Official Aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 407,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-08-27T14:09:28Z"
+    },
+    {
+      "videoId": "1fChOyuBrcc",
+      "title": "Dominator Festival 2017 - Maze of Martyr | Official Endshow",
+      "channel": "Dominator",
+      "durationSeconds": 1554,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-07-21T09:50:15Z"
+    },
+    {
+      "videoId": "sejK2UOTJuc",
+      "title": "Dominator Festival 2015 - Riders of Retaliation | Official aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 295,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-09-01T16:29:02Z"
+    },
+    {
+      "videoId": "ppcMDaIqkkw",
+      "title": "DOMINATOR 2014 AFTERMOVIE",
+      "channel": "Dominator",
+      "durationSeconds": 324,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-08-27T17:00:23Z"
+    },
+    {
+      "videoId": "8yTkR4AOOJ0",
+      "title": "Dominator 2019 - Rally of Retribution | Official Closing Show",
+      "channel": "Dominator",
+      "durationSeconds": 2029,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-07-25T14:59:02Z"
+    },
+    {
+      "videoId": "0oxyaDT2v9A",
+      "title": "Dominator Festival 2017 - Maze of Martyr | Official aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 336,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-09-19T15:26:42Z"
+    },
+    {
+      "videoId": "bN_OuTZhyTg",
+      "title": "Dominator Festival 2018 - Wrath of Warlords | \"25 Years of Neophyte Hardcore'\" Closing Show",
+      "channel": "Dominator",
+      "durationSeconds": 1645,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-07-26T15:55:30Z"
+    },
+    {
+      "videoId": "5vi9LxLRW78",
+      "title": "Dominator Festival 2012 - Official Aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 237,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-08-28T07:57:55Z"
+    },
+    {
+      "videoId": "uEH-msAB0x8",
+      "title": "Paul Elstak Live @ Dominator 2019 - Rally of Retribution",
+      "channel": "Dominator",
+      "durationSeconds": 3611,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-10-17T15:00:10Z"
+    },
+    {
+      "videoId": "7XTu49OCnpU",
+      "title": "Dominator Festival 2016 - Methods of Mutilation | Official Endshow",
+      "channel": "Dominator",
+      "durationSeconds": 1617,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-07-18T18:47:04Z"
+    },
+    {
+      "videoId": "7kQn5tvaYWw",
+      "title": "Carnival of Doom 2014 - Official aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 182,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-11-26T16:52:31Z"
+    },
+    {
+      "videoId": "hO_x7UHuZkI",
+      "title": "Dominator Festival 2016 - Methods of Mutilation | Official aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 315,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-09-08T15:00:03Z"
+    },
+    {
+      "videoId": "cWJndtjFSd4",
+      "title": "Dominator Festival 2019 - Rally of Retribution | Official aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 315,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-03-04T18:00:10Z"
+    },
+    {
+      "videoId": "50J05q7A5Fw",
+      "title": "Dominator Festival 2023 - Voyage of  the Damned | The Endshow",
+      "channel": "Dominator",
+      "durationSeconds": 994,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-07-19T18:00:10Z"
+    },
+    {
+      "videoId": "y2Z4DOg7_aA",
+      "title": "Dominator Festival 2022 - Hell of a Ride | Official Endshow",
+      "channel": "Dominator",
+      "durationSeconds": 993,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-07-20T17:00:40Z"
+    },
+    {
+      "videoId": "D43k8FXX7R0",
+      "title": "Miss K8 Live @ Dominator 2019 - Rally of Retribution",
+      "channel": "Dominator",
+      "durationSeconds": 1718,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-10-03T12:00:02Z"
+    },
+    {
+      "videoId": "ZSdPlEJ_J58",
+      "title": "Dominator 2024 - The Core Citadel | The Saturday Endshow",
+      "channel": "Dominator",
+      "durationSeconds": 923,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-25T17:00:08Z"
+    },
+    {
+      "videoId": "L-ErdMRxU44",
+      "title": "Dr. Peacock Live @ Dominator 2019 - Rally of Retribution",
+      "channel": "Dominator",
+      "durationSeconds": 1881,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-29T11:00:03Z"
+    },
+    {
+      "videoId": "YEOQ8qh0_XM",
+      "title": "Angerfist @ We Will Prevail - The Spectacle | Dominator Festival",
+      "channel": "Dominator",
+      "durationSeconds": 1880,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-08-14T15:00:30Z"
+    },
+    {
+      "videoId": "l-jR4ErZgkY",
+      "title": "Angerfist pres. Retaliate @ Dominator 2024 - The Core Citadel",
+      "channel": "Dominator",
+      "durationSeconds": 3687,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-10T17:00:41Z"
+    },
+    {
+      "videoId": "W3oh2eJwhJw",
+      "title": "Nirvana of Noise 2013 - Official Aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 182,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-11-14T15:57:40Z"
+    },
+    {
+      "videoId": "8Z6sSNUWM60",
+      "title": "Rooler @ Dominator Festival 2022 - Hell of a Ride",
+      "channel": "Dominator",
+      "durationSeconds": 3472,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-09-07T14:00:06Z"
+    },
+    {
+      "videoId": "UvUd-Iwr1zo",
+      "title": "Angerfist @ Dominator Festival 2022 - Hell of a Ride",
+      "channel": "Dominator",
+      "durationSeconds": 1811,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-09-21T14:00:13Z"
+    },
+    {
+      "videoId": "Rx9gYDWMHrI",
+      "title": "Miss K8 @ We Will Prevail - The Spectacle | Dominator Festival",
+      "channel": "Dominator",
+      "durationSeconds": 2120,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-07-31T12:00:15Z"
+    },
+    {
+      "videoId": "kRrpFp01Kb0",
+      "title": "Partyraiser VS Spitnoise @ Dominator Festival 2022 - Hell of a Ride",
+      "channel": "Dominator",
+      "durationSeconds": 3717,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-10-05T14:11:24Z"
+    },
+    {
+      "videoId": "caCjlVO7ZGA",
+      "title": "AniMe @ Dominator Festival 2023 - Voyage of the Damned",
+      "channel": "Dominator",
+      "durationSeconds": 1810,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-08-31T15:30:08Z"
+    },
+    {
+      "videoId": "X5DOk_7enVM",
+      "title": "Deadly Guns Live @ Dominator 2019 - Rally of Retribution",
+      "channel": "Dominator",
+      "durationSeconds": 3651,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-09-13T15:00:11Z"
+    },
+    {
+      "videoId": "dAwanbgLb58",
+      "title": "N-Vitral Live @ Dominator 2019 - Rally of Retribution",
+      "channel": "Dominator",
+      "durationSeconds": 2522,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-02-17T12:00:05Z"
+    },
+    {
+      "videoId": "VyFoztHR-04",
+      "title": "Dominator 2025 - 20 Years of Hardcore Domination | The Saturday Endshow",
+      "channel": "Dominator",
+      "durationSeconds": 971,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-25T14:00:07Z"
+    },
+    {
+      "videoId": "E1sxDQMBbAo",
+      "title": "Dr. Peacock @ Dominator 2024 - The Core Citadel",
+      "channel": "Dominator",
+      "durationSeconds": 3379,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-18T17:00:08Z"
+    },
+    {
+      "videoId": "9Qsd6Y0ov-Q",
+      "title": "Miss K8 'Eclipse' Album showcase @ Dominator Festival 2022 - Hell of a Ride",
+      "channel": "Dominator",
+      "durationSeconds": 3525,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-08-24T14:00:05Z"
+    },
+    {
+      "videoId": "pDWxIRaizc4",
+      "title": "The Gatekeeper: Angerfist @ Dominator 2025 | 20 Years of Hardcore Domination",
+      "channel": "Dominator",
+      "durationSeconds": 2648,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-04T17:00:07Z"
+    },
+    {
+      "videoId": "OQsX0dsNibk",
+      "title": "Dominator Festival 2022 - Hell of A Ride | Official Aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 295,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-02-28T16:00:11Z"
+    },
+    {
+      "videoId": "IcCuV_b8iDw",
+      "title": "Dominator 2024 - The Core Citadel | Official Aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 232,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-22T17:00:28Z"
+    },
+    {
+      "videoId": "dYAMjdawwuI",
+      "title": "Dominator 2023 - Voyage of the Damned | Official Aftermovie",
+      "channel": "Dominator",
+      "durationSeconds": 280,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-11-30T18:00:09Z"
+    },
+    {
+      "videoId": "tK4kiP2QcXI",
+      "title": "Deadly Guns @ Dominator Festival 2022 - Hell of a Ride",
+      "channel": "Dominator",
+      "durationSeconds": 2675,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-10-12T14:00:27Z"
+    },
+    {
+      "videoId": "VAhxuzv1I3k",
+      "title": "Angerfist LIVE @ Dominator Festival 2023 - Voyage of the Damned",
+      "channel": "Dominator",
+      "durationSeconds": 2620,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-04T17:00:08Z"
+    },
+    {
+      "videoId": "K7jIKyOJy0o",
+      "title": "MONEGROS DESERT FESTIVAL 2025: THE AFTERMOVIE",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 338,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-03T15:44:07Z"
+    },
+    {
+      "videoId": "BsVoyDvsOOg",
+      "title": "Monegros Desert Festival 2024 - Official Aftermovie",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 265,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-15T16:00:09Z"
+    },
+    {
+      "videoId": "1iqYCS0sZy8",
+      "title": "Official Aftermovie MDF2023",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 287,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-09-20T16:14:07Z"
+    },
+    {
+      "videoId": "JLfuyd-L_0g",
+      "title": "MONEGROS DESERT FESTIVAL 2013 OFFICIAL AFTERMOVIE #LoveMonegros",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 262,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-11-13T19:57:31Z"
+    },
+    {
+      "videoId": "IvQanV8Ki5o",
+      "title": "MONEGROS DESERT FESTIVAL 2012 (AFTERMOVIE PREVIEW) FULL AFTERMOVIE SOON",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 183,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-08-02T14:04:31Z"
+    },
+    {
+      "videoId": "u7xFIjn71kI",
+      "title": "Aftermovie Monegros Desert Festival",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 166,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2011-12-01T19:18:45Z"
+    },
+    {
+      "videoId": "sx6_l6skb5o",
+      "title": "Indira Paganotto⎮Closing Monegros Desert Festival 2025",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 7400,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-13T17:00:58Z"
+    },
+    {
+      "videoId": "p2S3AvnxZQc",
+      "title": "Fatima Hajji⎮Monegros Desert Festival 2025",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 5064,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-04T17:00:07Z"
+    },
+    {
+      "videoId": "xKiTxjI9Ppk",
+      "title": "FULL AFTERMOVIE MONEGROS DESERT FESTIVAL 2012",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 409,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-10-27T11:33:57Z"
+    },
+    {
+      "videoId": "dzHnJ9iLKoU",
+      "title": "Los secretos del festival más grande del desierto: Monegros",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 1869,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-08-16T16:00:39Z"
+    },
+    {
+      "videoId": "oVn8LMhjkQw",
+      "title": "DJ PEPO | Awakenings Stage - Monegros Desert Festival 2026",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 7270,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-08-05T14:00:05Z"
+    },
+    {
+      "videoId": "IbWwJwxSL3A",
+      "title": "ROAD TO MONEGROS 2022 by 8.6 Beer: PACO OSUNA takes the plane into the Desert",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 3846,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-07-31T19:08:39Z"
+    },
+    {
+      "videoId": "HT_94NAWE3E",
+      "title": "LIVE: @MonegrosOfficial | @beatport Live",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 16409,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-08-01T16:51:05Z"
+    },
+    {
+      "videoId": "F9YVcuaOFl4",
+      "title": "Adiel from Monegros Aircraft - Monegros Desert Festival",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 5016,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-12-02T10:28:26Z"
+    },
+    {
+      "videoId": "r3V6hk9BcqE",
+      "title": "ÜBERKIKZ | Awakenings Stage - Monegros Desert Festival 2026",
+      "channel": "MONEGROS DESERT FESTIVAL",
+      "durationSeconds": 4634,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-08-11T16:00:18Z"
+    },
+    {
+      "videoId": "uhrBXpal2iY",
+      "title": "This is Love too - Oficial Aftermovie Medusa 2026",
+      "channel": "Medusa Festival",
+      "durationSeconds": 169,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-16T11:07:32Z"
+    },
+    {
+      "videoId": "gsZvgQNoLbw",
+      "title": "MARCHICA X MEDUSA  | AFTERMOVIE COMPLETO",
+      "channel": "Medusa Festival",
+      "durationSeconds": 258,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-02-10T14:25:58Z"
+    },
+    {
+      "videoId": "Kudv5lasmco",
+      "title": "MATTN - Live Medusa Festival 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 2834,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-10T13:52:12Z"
+    },
+    {
+      "videoId": "yOnsh9_ti1I",
+      "title": "Medusa Festival 2018 Aftermovie Oficial",
+      "channel": "Medusa Festival",
+      "durationSeconds": 347,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-09-23T18:00:09Z"
+    },
+    {
+      "videoId": "CbRoIUjeNM8",
+      "title": "Medusa Festival 2019 Aftermovie Oficial",
+      "channel": "Medusa Festival",
+      "durationSeconds": 430,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-10-13T10:00:11Z"
+    },
+    {
+      "videoId": "iPn6mzMs2bY",
+      "title": "Dj Nano - Live @MedusaTV 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 3577,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-11T14:31:11Z"
+    },
+    {
+      "videoId": "YQqjmX3F4kc",
+      "title": "Medusa Festival 2017 - Aftermovie Oficial",
+      "channel": "Medusa Festival",
+      "durationSeconds": 596,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-12-20T18:00:06Z"
+    },
+    {
+      "videoId": "-oHUtdrIU0w",
+      "title": "Juicy M - Live At Medusa Sunbeach Festival 2017",
+      "channel": "Medusa Festival",
+      "durationSeconds": 3430,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-02-05T17:00:00Z"
+    },
+    {
+      "videoId": "FljXwcBclq0",
+      "title": "Deadmau5 - Live @MedusaTV 2018",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5684,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-31T11:34:49Z"
+    },
+    {
+      "videoId": "Y65k_dtjS94",
+      "title": "Headhunterz - Live At Medusa Sunbeach Festival 2017",
+      "channel": "Medusa Festival",
+      "durationSeconds": 4714,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-01-22T11:30:00Z"
+    },
+    {
+      "videoId": "QhLaWZxCZWc",
+      "title": "Marshmello - Live @MedusaTV 2018",
+      "channel": "Medusa Festival",
+      "durationSeconds": 4526,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-31T07:45:48Z"
+    },
+    {
+      "videoId": "rVMMBbi3Asc",
+      "title": "JAMIE JONES - Live @MedusaTV 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 7295,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-04-08T08:16:03Z"
+    },
+    {
+      "videoId": "Z1JX1zG8ifs",
+      "title": "Medusa SunBeach Festival 2015 - Aftermovie Oficial",
+      "channel": "Medusa Festival",
+      "durationSeconds": 514,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-12-20T18:20:22Z"
+    },
+    {
+      "videoId": "WFE_6cH3_bQ",
+      "title": "Alesso - Live At Medusa Sunbeach Festival 2017",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5034,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-01-25T17:00:04Z"
+    },
+    {
+      "videoId": "jFgcoE0gQjs",
+      "title": "Medusa Sunbeach Festival 2016 - Aftermovie Oficial",
+      "channel": "Medusa Festival",
+      "durationSeconds": 457,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-01-08T19:00:03Z"
+    },
+    {
+      "videoId": "6wkioQT2SpY",
+      "title": "Steve Aoki - Live at Medusa Sunbeach Festival 2017",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5508,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-11-14T15:58:27Z"
+    },
+    {
+      "videoId": "KYFulR8tBAk",
+      "title": "John Digweed | Medusa Festival 2018",
+      "channel": "Medusa Festival",
+      "durationSeconds": 6153,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-08T10:44:59Z"
+    },
+    {
+      "videoId": "J_sxxI0_s_Q",
+      "title": "Fatima Hajji | Medusa Festival 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5311,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-07T12:08:13Z"
+    },
+    {
+      "videoId": "Nh1OOkBqMyc",
+      "title": "Marco Faraone - Live @MedusaTV 2019 - Resonance Stage",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5955,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-10T09:01:39Z"
+    },
+    {
+      "videoId": "T5p4YftuI9g",
+      "title": "MEDUSA 2024 X ANIVERSARIO | AFTERMOVIE OFICIAL",
+      "channel": "Medusa Festival",
+      "durationSeconds": 212,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-09T17:00:06Z"
+    },
+    {
+      "videoId": "B_gVf9-gHok",
+      "title": "NIC FANCIULLI | Medusa Festival 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5350,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-02-25T16:33:04Z"
+    },
+    {
+      "videoId": "tuNhKU8YUqQ",
+      "title": "AFROJACK live at MEDUSA FESTIVAL 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5480,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-10-08T08:10:48Z"
+    },
+    {
+      "videoId": "uudPwkONyNM",
+      "title": "Chelina Manuhutu | Medusa Festival 2018 | Resonance Stage",
+      "channel": "Medusa Festival",
+      "durationSeconds": 6674,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-03T08:18:18Z"
+    },
+    {
+      "videoId": "74j2nlPE7Tw",
+      "title": "SALVATORE GANACCI live at MEDUSA FESTIVAL 2019.",
+      "channel": "Medusa Festival",
+      "durationSeconds": 3872,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-10-08T09:12:09Z"
+    },
+    {
+      "videoId": "p5JCzpeYM14",
+      "title": "Krewella - Live @MedusaTV 2018",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5343,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-04-01T11:49:19Z"
+    },
+    {
+      "videoId": "w-o8uJcHbf8",
+      "title": "REEKO - Live @MedusaTV 2019 - Resonance stage",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5320,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-25T08:12:20Z"
+    },
+    {
+      "videoId": "4vZnDx-8COM",
+      "title": "Dimitri Vangelis & Wyman - Live At Medusa Sunbeach Festival 2017",
+      "channel": "Medusa Festival",
+      "durationSeconds": 4950,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-03-14T16:00:01Z"
+    },
+    {
+      "videoId": "gKh_z8xa3v8",
+      "title": "Dannic - Live At Medusa Sunbeach Festival 2017",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5318,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-01-17T18:00:05Z"
+    },
+    {
+      "videoId": "lJgy0KEJx6I",
+      "title": "SUBZERO PROJECT live at MEDUSA FESTIVAL 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 3728,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-10-08T10:07:07Z"
+    },
+    {
+      "videoId": "yupde_ZDRos",
+      "title": "Dimitri Vegas & Like Mike - Live @MedusaTV 2019",
+      "channel": "Medusa Festival",
+      "durationSeconds": 3767,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-04-20T12:50:21Z"
+    },
+    {
+      "videoId": "1k4QvziOAMo",
+      "title": "Andres Campo - Live @MedusaTV ELROW Stage 2018",
+      "channel": "Medusa Festival",
+      "durationSeconds": 5204,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-04-28T11:11:51Z"
+    },
+    {
+      "videoId": "xwhEJzL85-8",
+      "title": "Primer Music Festival 2025 | Official Aftermovie",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 343,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-03-29T13:09:33Z"
+    },
+    {
+      "videoId": "ZkgHZfMar6I",
+      "title": "Primer Music Festival 2024 | Official Aftermovie",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 332,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-04T13:00:26Z"
+    },
+    {
+      "videoId": "NRe7RT1FCP8",
+      "title": "Primer Music Festival 2023 | Official Aftermovie",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 230,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-02-29T13:00:08Z"
+    },
+    {
+      "videoId": "tACItb5ZdMc",
+      "title": "Primer Music Festival | Official Aftermovie 2022",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 234,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-03-28T12:00:09Z"
+    },
+    {
+      "videoId": "B60gK4J2EsM",
+      "title": "Primer Music Festival 2019 | Official Aftermovie",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 328,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-04-28T19:59:19Z"
+    },
+    {
+      "videoId": "l-QFtCg2_BE",
+      "title": "Primer Music Festival 2018 | Official Aftermovie",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 276,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-03-20T18:13:16Z"
+    },
+    {
+      "videoId": "3cUU1OXMlXY",
+      "title": "La Luz Live Sessions @ Athens Metro Mall by Primer Music Festival",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 20031,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-05-05T21:11:34Z"
+    },
+    {
+      "videoId": "iWpfnP1hjgs",
+      "title": "La Luz Live Sessions @ Athens Metro Mall by Primer Music Festival",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 8716,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-04-08T22:46:37Z"
+    },
+    {
+      "videoId": "Fn7m7Xh40Ps",
+      "title": "La Luz Live Sessions @ Athens Metro Mall by Primer Music Festival",
+      "channel": "Primer Music Festival",
+      "durationSeconds": 10407,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-04-08T20:52:14Z"
+    },
+    {
+      "videoId": "33ovC4yacro",
+      "title": "Soundscape Festival 2025 | Life Park İstanbul | Official Aftermovie (Chapter V)",
+      "channel": "LifePark İstanbul",
+      "durationSeconds": 39,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-07T10:58:19Z"
+    },
+    {
+      "videoId": "ck1ieC56AJA",
+      "title": "Soundscape Festival 2026 | Official Aftermovie | Chapter VI • Istanbul",
+      "channel": "LifePark İstanbul",
+      "durationSeconds": 174,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-17T09:11:08Z"
+    },
+    {
+      "videoId": "r5oNDF_Wqwg",
+      "title": "Universo Paralello 18 | Documentário Oficial ",
+      "channel": "Universo Paralello Festival",
+      "durationSeconds": 1807,
+      "groupTitle": "DOCUMENTAL",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-29T21:00:06Z"
+    },
+    {
+      "videoId": "NWg58dA9gAA",
+      "title": "After Movie Universo Paralello#14",
+      "channel": "Universo Paralello Festival",
+      "durationSeconds": 618,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-02-02T17:22:08Z"
+    },
+    {
+      "videoId": "054SoyWPz-c",
+      "title": "Universo Paralello #15 | Doc",
+      "channel": "Universo Paralello Festival",
+      "durationSeconds": 954,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-07-13T22:18:54Z"
+    },
+    {
+      "videoId": "hl-VBs4Y2K4",
+      "title": "SWARUP - 50 Anos - Universo Paralello",
+      "channel": "Universo Paralello Festival",
+      "durationSeconds": 9233,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-06-29T01:22:56Z"
+    },
+    {
+      "videoId": "jBUqt0Tpnk8",
+      "title": "Manifesto pela PAZ  Festival UNIVERSO PARALELLO #up17",
+      "channel": "Universo Paralello Festival",
+      "durationSeconds": 8752,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-12-30T15:01:39Z"
+    },
+    {
+      "videoId": "oA3cwCDh6wE",
+      "title": "Aftermovie Delta Festival 2025 - Marseille City",
+      "channel": "Delta Festival",
+      "durationSeconds": 476,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-03T10:28:49Z"
+    },
+    {
+      "videoId": "Yg1Tsj0mPRg",
+      "title": "Monde Des Possibles 2024 - Aftermovie Officiel",
+      "channel": "Delta Festival",
+      "durationSeconds": 192,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-17T10:25:22Z"
+    },
+    {
+      "videoId": "8uurC640rUo",
+      "title": "DELTA FESTIVAL 2024 I AFTERMOVIE OFFICIEL",
+      "channel": "Delta Festival",
+      "durationSeconds": 388,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-24T16:00:11Z"
+    },
+    {
+      "videoId": "BWHDnyM5iu0",
+      "title": "Aftermovie Monde des Possibles - Delta Festival 2023",
+      "channel": "Delta Festival",
+      "durationSeconds": 377,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-12-19T09:55:30Z"
+    },
+    {
+      "videoId": "xr_VbZvCre8",
+      "title": "Delta Festival 2023 - Dream Edition - AFTERMOVIE OFFICIEL",
+      "channel": "Delta Festival",
+      "durationSeconds": 408,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-10-09T15:08:16Z"
+    },
+    {
+      "videoId": "7rFFd7W1Vg0",
+      "title": "AFTERMOVIE MONDE DES POSSIBLES",
+      "channel": "Delta Festival",
+      "durationSeconds": 472,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-02-06T14:15:53Z"
+    },
+    {
+      "videoId": "-L7ywQK9zMI",
+      "title": "Delta Festival 2022 : World Edition - OFFICIAL AFTERMOVIE",
+      "channel": "Delta Festival",
+      "durationSeconds": 315,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-07-25T14:08:45Z"
+    },
+    {
+      "videoId": "dwJKBG8__M4",
+      "title": "AFTERMOVIE OFFICIEL - Delta Festival 2021 : Edition Woodstock",
+      "channel": "Delta Festival",
+      "durationSeconds": 364,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-11-09T16:02:14Z"
+    },
+    {
+      "videoId": "Dt5YQNK8N3M",
+      "title": "Ensemble sur les plages ( l'AFTERMOVIE OFFICIEL)",
+      "channel": "Delta Festival",
+      "durationSeconds": 172,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-07-23T14:49:32Z"
+    },
+    {
+      "videoId": "VUO3yM76o0E",
+      "title": "Scène des Possibles - AGORA SANTÉ Delta Festival 2025",
+      "channel": "Delta Festival",
+      "durationSeconds": 3115,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-16T08:02:44Z"
+    },
+    {
+      "videoId": "mWN04Lp6MFg",
+      "title": "Scène des Possibles - AGORA CULTURE Delta 2025",
+      "channel": "Delta Festival",
+      "durationSeconds": 3630,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-26T08:33:27Z"
+    },
+    {
+      "videoId": "tiX5L-coGM0",
+      "title": "Scène des Possibles - AGORA ENVIRONNEMENT Delta Festival 2025",
+      "channel": "Delta Festival",
+      "durationSeconds": 2309,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-19T08:54:58Z"
+    },
+    {
+      "videoId": "QnJDDg1BpJo",
+      "title": "Scène des Possibles - AGORA VIVRE ENSEMBLE Delta 2025",
+      "channel": "Delta Festival",
+      "durationSeconds": 3540,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-25T09:15:10Z"
+    },
+    {
+      "videoId": "wt2gK079-jQ",
+      "title": "Scène des Possibles - AGORA ECONOMIE Delta Festival 2025",
+      "channel": "Delta Festival",
+      "durationSeconds": 4268,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-12T09:29:26Z"
+    },
+    {
+      "videoId": "MAxsB6FafG8",
+      "title": "Scène des Possibles - AGORA INTERNATIONALE Delta Festival 2025",
+      "channel": "Delta Festival",
+      "durationSeconds": 2486,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-15T14:08:25Z"
+    },
+    {
+      "videoId": "Tms381S6WnY",
+      "title": "Château Perché 2025 - Aftermovie",
+      "channel": "Perchépolis",
+      "durationSeconds": 300,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-28T16:00:58Z"
+    },
+    {
+      "videoId": "m-gqOmd1TYQ",
+      "title": "Aftermovie Château Perché 2022 - Avrilly",
+      "channel": "Perchépolis",
+      "durationSeconds": 323,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-10-03T11:32:25Z"
+    },
+    {
+      "videoId": "uMrAf79SGC4",
+      "title": "Aftermovie Château Perché 2019",
+      "channel": "Perchépolis",
+      "durationSeconds": 187,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-09-25T16:24:45Z"
+    },
+    {
+      "videoId": "a4qGWo7prSo",
+      "title": "Aftermovie Château Perché - Avrilly 2018",
+      "channel": "Perchépolis",
+      "durationSeconds": 357,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-09-19T12:34:31Z"
+    },
+    {
+      "videoId": "0Ma6NLysN1Y",
+      "title": "Aftermovie Château Perché 2017 - Ainay-le-Vieil",
+      "channel": "Perchépolis",
+      "durationSeconds": 213,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-03-30T14:27:12Z"
+    },
+    {
+      "videoId": "zLLa0pvszaI",
+      "title": "Aftermovie Château Perché Festival - Ravel",
+      "channel": "Perchépolis",
+      "durationSeconds": 346,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-11-09T08:50:20Z"
+    },
+    {
+      "videoId": "UdgpQts3phM",
+      "title": "CHATEAU PERCHE Aftermovie Busset #2",
+      "channel": "Perchépolis",
+      "durationSeconds": 149,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-06-13T08:51:23Z"
+    },
+    {
+      "videoId": "k4nBzIpARDA",
+      "title": "Perchéland - Jack de Marseille",
+      "channel": "Perchépolis",
+      "durationSeconds": 3828,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-09-18T08:55:07Z"
+    },
+    {
+      "videoId": "j0x9D2pQJYk",
+      "title": "Château Perché 2023 - BAZOCHES // Eat My Butterfly - EMB (live)",
+      "channel": "Perchépolis",
+      "durationSeconds": 5473,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-01-28T20:16:54Z"
+    },
+    {
+      "videoId": "bFsccaNBkTE",
+      "title": "Techno L Escargot -  A licentious night on the boat Infanta Combitta",
+      "channel": "Perchépolis",
+      "durationSeconds": 3787,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-05-24T09:09:35Z"
+    },
+    {
+      "videoId": "A3cfnIX68_0",
+      "title": "Léon @ Château Perché Festival 2026",
+      "channel": "Perchépolis",
+      "durationSeconds": 7470,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-25T17:00:28Z"
+    },
+    {
+      "videoId": "tqs0sxAdbZE",
+      "title": "Natural Limit @ Château Perché 2026",
+      "channel": "Perchépolis",
+      "durationSeconds": 5242,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-25T17:00:23Z"
+    },
+    {
+      "videoId": "C9upbZDRRek",
+      "title": "Goutte2mere @ Château Perché 2026",
+      "channel": "Perchépolis",
+      "durationSeconds": 3107,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-25T17:00:12Z"
+    },
+    {
+      "videoId": "inVblmjctSc",
+      "title": "Man @ Château Perché Festival 2027",
+      "channel": "Perchépolis",
+      "durationSeconds": 2437,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-25T17:00:18Z"
+    },
+    {
+      "videoId": "Rd56mKt2dXI",
+      "title": "Hochiwah @ Château Perché 2026",
+      "channel": "Perchépolis",
+      "durationSeconds": 2888,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-25T17:00:25Z"
+    },
+    {
+      "videoId": "z5M1rBI0gzI",
+      "title": "Nostalgia del Futuro II - Kappa FuturFestival Aftermovie 2026",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 470,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-22T15:30:30Z"
+    },
+    {
+      "videoId": "gwbZISet7Gg",
+      "title": "Vintage Culture B2B Beltran @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5169,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-22T16:01:12Z"
+    },
+    {
+      "videoId": "QfkgSlmoe1I",
+      "title": "Charlotte de Witte @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5300,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-20T17:27:36Z"
+    },
+    {
+      "videoId": "oSphIih97dE",
+      "title": "Miss Monique @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5545,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-02-12T17:00:06Z"
+    },
+    {
+      "videoId": "ZmbZQ9hAsJE",
+      "title": "Adam Beyer B2B Maceo Plex @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5449,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-23T16:01:07Z"
+    },
+    {
+      "videoId": "_1CrT99OqVA",
+      "title": "Lilly Palmer @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5403,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-02-24T17:00:06Z"
+    },
+    {
+      "videoId": "f8xAH6Y46ns",
+      "title": "Enrico Sangiuliano @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5254,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-02-04T17:00:06Z"
+    },
+    {
+      "videoId": "4qxhTOMyNiI",
+      "title": "Enrico Sangiuliano @ Kappa FuturFestival 2024",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 4794,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-08T16:00:15Z"
+    },
+    {
+      "videoId": "34KDt98IMxM",
+      "title": "Armin van Buuren live at Kappa FuturFestival 2026",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5261,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-10T18:00:06Z"
+    },
+    {
+      "videoId": "s7jgYP15Y0U",
+      "title": "Carl Cox Hybrid Set @ Kappa FuturFestival 2024",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5193,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-12T17:00:07Z"
+    },
+    {
+      "videoId": "RCvCIKBuFjs",
+      "title": "Chris Liebing @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5404,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-05-19T16:00:06Z"
+    },
+    {
+      "videoId": "hpyrgzFKsao",
+      "title": "Alignment @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5356,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-16T16:00:06Z"
+    },
+    {
+      "videoId": "X2moAq34dvo",
+      "title": "Kappa FuturFestival 2018 Official Aftermovie",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 169,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-07-18T09:21:38Z"
+    },
+    {
+      "videoId": "X7yQJA6Reyg",
+      "title": "Joe Claussell B2B Ron Trent @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 4031,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-18T15:00:27Z"
+    },
+    {
+      "videoId": "kZVuGRnvJfI",
+      "title": "DIPLO B2B BUSY P B2B TATYANA JANE FULL SET @ Kappa Futur Festival 2026",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 7113,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-08T16:00:09Z"
+    },
+    {
+      "videoId": "Uz_bmmgg-yk",
+      "title": "KFF16 | Official Aftermovie",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 211,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-08-02T20:10:21Z"
+    },
+    {
+      "videoId": "2Y9bahFQeXk",
+      "title": "@EnricoSangiulianoOfficial  SET at KFF23  #kappafuturfestival #futurfestival",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 1741,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-02-23T17:00:01Z"
+    },
+    {
+      "videoId": "tsUrtVf5Jtc",
+      "title": "DJ Hell @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 6861,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-15T17:01:01Z"
+    },
+    {
+      "videoId": "Mvo7f3j-CxY",
+      "title": "Seth Troxler B2B Skream @ Kappa FuturFestival 2024",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 6104,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-19T17:00:06Z"
+    },
+    {
+      "videoId": "taA-LfYa0Uw",
+      "title": "Kappa FuturFestival 2023 - The Official Aftermovie",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 201,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-11-10T18:07:52Z"
+    },
+    {
+      "videoId": "39rMkvHlr6A",
+      "title": "KFF17 | Official Aftermovie",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 156,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-08-07T13:04:19Z"
+    },
+    {
+      "videoId": "EhMhxV6QJmk",
+      "title": "Marie Montexier B2B Simone De Kunovich @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 7199,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-03-11T17:00:06Z"
+    },
+    {
+      "videoId": "q5N_Pyj57g4",
+      "title": "FUTUR / Kappa FuturFestival 2014 - Official Aftermovie",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 285,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-07-25T17:44:29Z"
+    },
+    {
+      "videoId": "n9ELeu2uzIY",
+      "title": "OGUZ @ Kappa FuturFestival 2025",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 3269,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-09T17:01:31Z"
+    },
+    {
+      "videoId": "OlVFp64Yu5I",
+      "title": "Hugel @ Kappa FuturFestival 2024",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5324,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-14T16:11:08Z"
+    },
+    {
+      "videoId": "lEyydtSiQPs",
+      "title": "VINTAGE CULTURE | KAPPA FUTURFESTIVAL 2023",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 1486,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-04-12T17:00:25Z"
+    },
+    {
+      "videoId": "8KdZcrNX-PU",
+      "title": "Agoria @ Kappa FuturFestival 2026",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5976,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-10T16:00:06Z"
+    },
+    {
+      "videoId": "y4XCDWC4a2U",
+      "title": "NEOPOP Festival 2025 _ Official Aftermovie",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 127,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-03T18:21:08Z"
+    },
+    {
+      "videoId": "HQenjUbwGQc",
+      "title": "NEOPOP Festival 2024 _ Official Aftermovie",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 114,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-01T12:20:34Z"
+    },
+    {
+      "videoId": "icuIZJSI1RQ",
+      "title": "NEOPOP Festival 2023 Official Aftermovie",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 105,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-09-18T16:03:55Z"
+    },
+    {
+      "videoId": "tEJGAS049_I",
+      "title": "NEOPOP Festival 2022 Official Aftermovie",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 152,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-10-19T11:45:34Z"
+    },
+    {
+      "videoId": "SuUmeEzQLX4",
+      "title": "Paco Osuna (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 5472,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-10T02:59:36Z"
+    },
+    {
+      "videoId": "ilL5V-lbJsg",
+      "title": "NEOPOP 2016 official after movie",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 169,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-10-14T12:28:31Z"
+    },
+    {
+      "videoId": "lER35_B57Dw",
+      "title": "Official aftermovie | Neopop Festival 2017",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 170,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-10-26T15:17:55Z"
+    },
+    {
+      "videoId": "DNu-gHHDM2k",
+      "title": "NEOPOP 2015 Official After Movie",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 212,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-01-28T16:57:32Z"
+    },
+    {
+      "videoId": "26SXQ7l80UM",
+      "title": "Hardfloor [Live] (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 3483,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-11T00:30:07Z"
+    },
+    {
+      "videoId": "9UjYeW6mqxE",
+      "title": "Neopop Festival 2019 official aftermovie",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 157,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-11-19T12:10:51Z"
+    },
+    {
+      "videoId": "MJR_a7rZ_e8",
+      "title": "KiNK [Live] (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 7326,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-09T08:26:02Z"
+    },
+    {
+      "videoId": "s2YSislkAsw",
+      "title": "Nastia b2b Daria Kolosova (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 7009,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-11T02:59:57Z"
+    },
+    {
+      "videoId": "gxBFWSARj5w",
+      "title": "The Advent [Live 90s Set] (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 1246,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-11T07:50:18Z"
+    },
+    {
+      "videoId": "nEKPNI26wJw",
+      "title": "Heineken Anti Stage - Live Series #2 – Ivan Smagghe",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 5362,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-05T17:12:27Z"
+    },
+    {
+      "videoId": "58w_YQSwKgQ",
+      "title": "Magazino (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 6336,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-10T23:34:35Z"
+    },
+    {
+      "videoId": "KYrbfJkrSRg",
+      "title": "DJ Deep b2b Zadig (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 9991,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-11T12:10:16Z"
+    },
+    {
+      "videoId": "WjU-tLyinhg",
+      "title": "Heineken Anti Stage - Live Series #3 – Zadig",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 6300,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-19T19:09:50Z"
+    },
+    {
+      "videoId": "KX2dCfG4C3M",
+      "title": "Colin Benders [Live] (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 3324,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-10T01:22:18Z"
+    },
+    {
+      "videoId": "oOzvqyxyWE8",
+      "title": "KOLO55 - 9th Aug 2025 - NEOPOP Anti Stage",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 5436,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-03T10:34:01Z"
+    },
+    {
+      "videoId": "G8_zM2Blu6A",
+      "title": "Serginho b2b Zé Salvador (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 5383,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-09T23:55:21Z"
+    },
+    {
+      "videoId": "Df6zVf37K1o",
+      "title": "Dasha Rush [Live] (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 1652,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-10T05:55:38Z"
+    },
+    {
+      "videoId": "N6_0esfClDM",
+      "title": "Diana Oliveira (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 7100,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-09T21:36:32Z"
+    },
+    {
+      "videoId": "QyEuIW7G0so",
+      "title": "Vil (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 3037,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-10T02:15:35Z"
+    },
+    {
+      "videoId": "cx5003xb6Xo",
+      "title": "Boom Festival 2025: Music",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 241,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-02-01T13:18:48Z"
+    },
+    {
+      "videoId": "ZTrsenzgJCQ",
+      "title": "Boom Festival 2012 Film - The Alchemy Of Spirit (Part I of II)",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 2919,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-06-21T04:22:04Z"
+    },
+    {
+      "videoId": "9N1vz6Qj9IU",
+      "title": "Boom Festival 2014 Official Webdoc #1: The Feminine",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 948,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-01-13T12:12:36Z"
+    },
+    {
+      "videoId": "yh4Yv7jZIWQ",
+      "title": "Boom Festival 20 Years (1997-2017)",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 4343,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-10-23T22:50:28Z"
+    },
+    {
+      "videoId": "e_IlHSSIvac",
+      "title": "Boom Festival 2012 Film - The Alchemy Of Spirit (Part II of II)",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 2952,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-06-21T00:14:42Z"
+    },
+    {
+      "videoId": "5LWBu4UBw1A",
+      "title": "Boom Festival 2014 Official Webdoc #5: Love",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 1045,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-09-13T11:28:24Z"
+    },
+    {
+      "videoId": "KSDwFsnFQns",
+      "title": "Boom Festival - A Universal Message HD",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 4315,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-03-13T12:52:14Z"
+    },
+    {
+      "videoId": "9t6I8vwvkeA",
+      "title": "Johnny Blue - Chill Out Gardens 06 - Boom Festival 2014",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 14254,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-03-06T13:04:45Z"
+    },
+    {
+      "videoId": "qvaaBSCFeyk",
+      "title": "Boom Festival 2004: The Full Movie",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 3797,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2012-03-13T12:53:29Z"
+    },
+    {
+      "videoId": "rFEslktyhBI",
+      "title": "TELÚRICA - A Sensorial Film About Boom Festival 2018",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 1800,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-09-23T09:00:23Z"
+    },
+    {
+      "videoId": "UPBwaQHBxok",
+      "title": "Boom Festival 2014 Official Webdoc #2: Permaculture",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 1010,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-03-13T11:38:31Z"
+    },
+    {
+      "videoId": "NBMqog5ukEA",
+      "title": "Aes Dana - Chill Out Gardens 02 - Boom Festival 2014",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 6915,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-09-29T19:22:40Z"
+    },
+    {
+      "videoId": "nFU-sOWD4N8",
+      "title": "Boom Festival 2014 Official Webdoc #3: Creation",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 964,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-05-13T09:12:01Z"
+    },
+    {
+      "videoId": "ATmu_YItruU",
+      "title": "Sergio Walgood - Chill Out Gardens 05 - Boom Festival 2014",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 13972,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-02-17T19:15:59Z"
+    },
+    {
+      "videoId": "2P2PL40YdMg",
+      "title": "Hypogeo - Alchemy Circle 03 - Boom Festival 2014",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 5254,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-11-17T15:13:27Z"
+    },
+    {
+      "videoId": "kmcRRfSepYg",
+      "title": "Boom Festival 2014 - Part 1 of 4",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 1286,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2014-10-02T17:51:50Z"
+    },
+    {
+      "videoId": "kJRiSTj6m1Q",
+      "title": "Boom Festival 2014 Official Webdoc #6: Knowledge",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 1173,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-11-20T01:31:59Z"
+    },
+    {
+      "videoId": "ND2rhLkLFN8",
+      "title": "The Boomland: A Poetic and Sensory Film",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 2310,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-16T17:01:47Z"
+    },
+    {
+      "videoId": "Q-39-6YKUao",
+      "title": "Boom Festival 2014 Official Webdoc #4: Arts & Music",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 1204,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-07-13T23:43:53Z"
+    },
+    {
+      "videoId": "isRaGpTF0n4",
+      "title": "Loopus in Fabula - Alchemy Circle 22 - Boom Festival 2014",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 7516,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-09-24T17:38:13Z"
+    },
+    {
+      "videoId": "4wxcnzxqqsQ",
+      "title": "Kaya Project Live @ Dance Temple - Boom Festival 2016",
+      "channel": "Boom Festival Official Page",
+      "durationSeconds": 5580,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2017-03-06T13:17:15Z"
+    },
+    {
+      "videoId": "gdZ2amRPcJI",
+      "title": "Glitch Festival 2026 official aftermovie",
+      "channel": "Glitch Festival",
+      "durationSeconds": 182,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-19T09:58:38Z"
+    },
+    {
+      "videoId": "yFrLAbmO_E4",
+      "title": "Glitch Festival 2025 official aftermovie",
+      "channel": "Glitch Festival",
+      "durationSeconds": 195,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-15T09:00:06Z"
+    },
+    {
+      "videoId": "ZhKuXf8eDx8",
+      "title": "Glitch Festival 2024 official aftermovie",
+      "channel": "Glitch Festival",
+      "durationSeconds": 168,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-08T12:00:06Z"
+    },
+    {
+      "videoId": "PqATkcyuogc",
+      "title": "Glitch Festival 2023 official aftermovie",
+      "channel": "Glitch Festival",
+      "durationSeconds": 167,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-10-11T14:00:10Z"
+    },
+    {
+      "videoId": "TdnTQ_LsISc",
+      "title": "Glitch Festival 2022 official aftermovie",
+      "channel": "Glitch Festival",
+      "durationSeconds": 181,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-09-28T14:00:04Z"
+    },
+    {
+      "videoId": "04M1VIJV-cc",
+      "title": "KETTAMA b2b VTSS | Glitch Festival 2025",
+      "channel": "Glitch Festival",
+      "durationSeconds": 5477,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-06T13:00:06Z"
+    },
+    {
+      "videoId": "xWw3wQgcdqs",
+      "title": "DJ Gigola | Glitch Festival 2025",
+      "channel": "Glitch Festival",
+      "durationSeconds": 5405,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-20T17:00:24Z"
+    },
+    {
+      "videoId": "5NJ6IszT4a4",
+      "title": "FENIM0RE | Glitch Festival 2026",
+      "channel": "Glitch Festival",
+      "durationSeconds": 7300,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-07T15:00:06Z"
+    },
+    {
+      "videoId": "4hnddu-3b7Y",
+      "title": "Daria Kolosova | Glitch Festival 2026",
+      "channel": "Glitch Festival",
+      "durationSeconds": 5622,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-05T16:00:08Z"
+    },
+    {
+      "videoId": "GPChcSMqtMk",
+      "title": "ANNĒ b2b Sera J | Glitch Festival 2026",
+      "channel": "Glitch Festival",
+      "durationSeconds": 5365,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-16T16:00:08Z"
+    },
+    {
+      "videoId": "UfEKbLhKm_o",
+      "title": "LAMMER b2b MIJA | Glitch Melbourne 2026",
+      "channel": "Glitch Festival",
+      "durationSeconds": 5381,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-05-19T09:00:06Z"
+    },
+    {
+      "videoId": "9MhRuPk2N7U",
+      "title": "Upper90 | Glitch Melbourne 2026",
+      "channel": "Glitch Festival",
+      "durationSeconds": 5444,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-03T09:00:06Z"
+    },
+    {
+      "videoId": "Q-dw6m2mSUo",
+      "title": "Helena Lauwaert | Glitch Festival 2026",
+      "channel": "Glitch Festival",
+      "durationSeconds": 5246,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-20T15:00:07Z"
+    },
+    {
+      "videoId": "iv9pfKw7Cas",
+      "title": "CLOUDY F2F KUKO | FACE 2 FACE: COLOGNE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5284,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-05-31T16:11:42Z"
+    },
+    {
+      "videoId": "gCgrYUOu62k",
+      "title": "PASTIS & BUENRI F2F ADRIÁN MILLS | FACE 2 FACE: MADRID AQUAPARK | HARD-BOUNCE & MAKINA SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3885,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-09T17:00:06Z"
+    },
+    {
+      "videoId": "wO6DWfLwmtQ",
+      "title": "CLOUDY F2F NIKOLINA | FACE 2 FACE: KARLSRUHE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3607,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-11-27T17:00:06Z"
+    },
+    {
+      "videoId": "1InCoS63BQc",
+      "title": "NOVAH F2F CYNTHIA SPIERING | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3559,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-18T16:00:07Z"
+    },
+    {
+      "videoId": "OdFuRLx6MME",
+      "title": "ADRIÁN MILLS F2F ANDRES CAMPO | FACE 2 FACE: MONEGROS",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5410,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-08-05T16:00:06Z"
+    },
+    {
+      "videoId": "6Hlu9NEwwE8",
+      "title": "CLOUDY F2F ADRIÁN MILLS | FACE 2 FACE: COLOGNE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3664,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-09T14:00:06Z"
+    },
+    {
+      "videoId": "fL7c3Jg-m4U",
+      "title": "FUMI F2F PETERBLUE F2F NOISE MAFIA | FACE 2 FACE: BOGOTÁ | LATIN CLUB & BOUNCE SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5081,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-16T17:00:06Z"
+    },
+    {
+      "videoId": "-Lpk02lBkSw",
+      "title": "SERAFINA F2F ADRIÁN MILLS | FACE 2 FACE: COLOGNE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3687,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-11T14:00:06Z"
+    },
+    {
+      "videoId": "Q3gN-k5z1dg",
+      "title": "CLOUDY F2F ADRIÁN MILLS F2F AZYR | FACE 2 FACE: ADE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5545,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-11T17:00:06Z"
+    },
+    {
+      "videoId": "GodKcWjt-CE",
+      "title": "BAD BOOMBOX F2F MISCHLUFT | FACE 2 FACE: KARLSRUHE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3739,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-23T16:00:06Z"
+    },
+    {
+      "videoId": "w1cIeTtdOKY",
+      "title": "CLOUDY F2F WINSON | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3580,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-02-04T14:00:06Z"
+    },
+    {
+      "videoId": "--XQriv2g5Q",
+      "title": "BUENRI F2F ANDRES CAMPO | FACE 2 FACE: VALENCIA ARENA | MAKINA SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 7112,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-19T17:00:06Z"
+    },
+    {
+      "videoId": "xRiFyuSXI9U",
+      "title": "ADRIÁN MILLS F2F AZYR | FACE 2 FACE: HAMBURG",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3698,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-03-29T15:27:01Z"
+    },
+    {
+      "videoId": "SBEhZx6ODrc",
+      "title": "SERAFINA F2F FUMI | FACE 2 FACE: OPEN AIR",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3837,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-08-08T16:00:06Z"
+    },
+    {
+      "videoId": "FBagc1fqYCc",
+      "title": "NICOLAS JULIAN F2F NIKOLINA | FACE 2 FACE: HIVE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 2914,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-08-16T16:00:06Z"
+    },
+    {
+      "videoId": "jc8AhoF3UPY",
+      "title": "ANDRES CAMPO AKA KUKI F2F BUENRI | F2F: MONEGROS | MAKINA SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 9208,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-08-06T16:00:06Z"
+    },
+    {
+      "videoId": "eVvJcCdvvbA",
+      "title": "CHLÄR F2F YANAMASTE  | FACE 2 FACE: MONEGROS | FULL TECHNO SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3567,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-03T16:00:06Z"
+    },
+    {
+      "videoId": "0U3E0KJvm8s",
+      "title": "SERAFINA F2F RIANA HOLLEY | FACE 2 FACE: KARLSRUHE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3686,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-11-07T15:00:06Z"
+    },
+    {
+      "videoId": "SIdHZKBAxLs",
+      "title": "FATIMA HAJJI F2F ADRIÁN MILLS | FACE 2 FACE: EUSKADI ARENA | HARD TECHNO & 240 SOUND SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3714,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-27T17:00:06Z"
+    },
+    {
+      "videoId": "JHCRj6ASf_w",
+      "title": "ØTTA F2F ADRIÁN MILLS | FACE 2 FACE: COLOGNE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3491,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-08T14:00:06Z"
+    },
+    {
+      "videoId": "Wvnd72ZlPpI",
+      "title": "ADRIÁN MILLS F2F ZWILLING. | FACE 2 FACE: BERLIN",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3749,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-25T14:00:06Z"
+    },
+    {
+      "videoId": "aeSFqQva9vQ",
+      "title": "KUKO F2F VENDEX | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3791,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-04-24T16:00:22Z"
+    },
+    {
+      "videoId": "W3u-B7x6FbI",
+      "title": "SERAFINA F2F ZWILLING. | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3672,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-13T10:00:06Z"
+    },
+    {
+      "videoId": "vVlArMvQg30",
+      "title": "FUMI F2F ÜBERKIKZ | FACE 2 FACE: BELGRADE | HARD GROOVE SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 4001,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-01-16T17:00:06Z"
+    },
+    {
+      "videoId": "gS5cFO4hFrY",
+      "title": "O.B.I. F2F NIKOLINA | FACE 2 FACE: FRANKFURT | SCHRANZ SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3763,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-13T16:00:06Z"
+    },
+    {
+      "videoId": "LEeqD6MqHis",
+      "title": "KITTI KAY F2F TECHNOKOOL | FACE 2 FACE: BUDAPEST | FULL HARDTECHNO SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3759,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-10T16:00:06Z"
+    },
+    {
+      "videoId": "ZgfbjCjb7ng",
+      "title": "KUKO F2F ADRIÁN MILLS // FACE 2 FACE - UNREAL SPECIAL // BOOTSHAUS COLOGNE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3692,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-10T14:00:05Z"
+    },
+    {
+      "videoId": "U9HGrnKjl1I",
+      "title": "6EJOU [Live] F2F DION [CDJs] | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3602,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-09-15T16:00:06Z"
+    },
+    {
+      "videoId": "uF3WQSthdb4",
+      "title": "SERAFINA F2F DJ GUESTLIST | FACE 2 FACE: FRANKFURT",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3444,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-30T14:00:06Z"
+    },
+    {
+      "videoId": "SG6qNFsW-VQ",
+      "title": "ADRIÁN MILLS F2F HITMILØW | FACE 2 FACE: COLOGNE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3386,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-06-21T16:00:06Z"
+    },
+    {
+      "videoId": "apvu1SaLUWU",
+      "title": "zwilling. F2F WILDERÍCH | FACE 2 FACE: RHEINGRÜN FESTIVAL | 240 SOUND SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3720,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-15T16:00:06Z"
+    },
+    {
+      "videoId": "45WeoK0THaI",
+      "title": "SERAFINA F2F ZWILLING. | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3551,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-21T14:00:06Z"
+    },
+    {
+      "videoId": "GSAUFgZdyVk",
+      "title": "FUTURE.666 F2F ÜBERKIKZ  | FACE 2 FACE: MONEGROS",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3641,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-08-10T16:00:06Z"
+    },
+    {
+      "videoId": "FQ2Hthdyq9I",
+      "title": "NICOLAS JULIAN F2F AIROD | FACE 2 FACE: PARIS",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 4704,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-06-23T16:00:06Z"
+    },
+    {
+      "videoId": "emaO2E9UHJw",
+      "title": "ADRIÁN MILLS F2F WILDERÍCH | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5449,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-22T14:00:06Z"
+    },
+    {
+      "videoId": "cKqGNMdU9-w",
+      "title": "HANNAH LAING F2F DAVID LÖHLEIN | FACE 2 FACE X ROTTERDAM RAVE: ADE 2025 | HARD HOUSE & BOUNCE SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5483,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-05T17:00:06Z"
+    },
+    {
+      "videoId": "AjOzGyevQ5U",
+      "title": "KUKO F2F KANDER | FACE 2 FACE: BERLIN",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3713,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-23T14:00:06Z"
+    },
+    {
+      "videoId": "FthTN86C9Xg",
+      "title": "CHARLEEN HERZIG F2F PARACEK | FACE 2 FACE X OST: NATUR ONE | HARD BOUNCE SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5543,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-08-12T16:00:06Z"
+    },
+    {
+      "videoId": "P-FnSduDah4",
+      "title": "DJ SISU F2F CARNADA | FACE 2 FACE: BARCELONA",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3564,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-27T17:00:06Z"
+    },
+    {
+      "videoId": "ShOUBYj1I3A",
+      "title": "KUKO F2F BYØRN | FACE 2 FACE: ROTTERDAM",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3642,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-24T14:00:06Z"
+    },
+    {
+      "videoId": "dwNJNUSzNiw",
+      "title": "ADRIÁN MILLS F2F SCHROTTHAGEN | FACE 2 FACE X UNREAL: STUTTGART EXPO | CINEMATIC TECHNO SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5381,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-01-15T17:00:06Z"
+    },
+    {
+      "videoId": "b1bUJ16txuE",
+      "title": "WILDERÍCH F2F HUMAN ERROR | FACE 2 FACE: POLLERWIESEN | RAVE FOREST UNDER HEAVY RAIN",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3562,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-06-24T16:00:06Z"
+    },
+    {
+      "videoId": "ot8qfG0MDus",
+      "title": "DELIA F2F GALACTXTX | FACE 2 FACE: SANTIAGO DE CHILE | TEKNOTRANS SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3656,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-03T17:00:06Z"
+    },
+    {
+      "videoId": "nRimNJdgcRU",
+      "title": "A.N.I. F2F IGDA | FACE 2 FACE: HIVE",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3462,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-23T16:00:06Z"
+    },
+    {
+      "videoId": "CMZ6PKKo3l8",
+      "title": "TRANCEMASTER KRAUSE F2F MIKA HEGGEMANN | FACE 2 FACE: BRUSSELS",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5366,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-02T16:00:06Z"
+    },
+    {
+      "videoId": "W7-oixru3mE",
+      "title": "SERAFINA F2F RAZZLE DAZZLER// Face 2 Face Berlin 3.0 // CLUB OST",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3537,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-17T14:00:07Z"
+    },
+    {
+      "videoId": "GCOglaUTAn4",
+      "title": "ADRIÁN MILLS DOING IT AGAIN 🤍🪐 #techno #dj #rave #face2face #240 #adrianmills",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 28,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-25T10:15:23Z"
+    },
+    {
+      "videoId": "_yfn98X93oQ",
+      "title": "ALBA FRANCH F2F DAVYBOI | FACE 2 FACE: MADRID AQUAPARK | HARDHOUSE SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3552,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-18T16:00:07Z"
+    },
+    {
+      "videoId": "Kw_OGLMv6xc",
+      "title": "ADRIÁN MILLS F2F KANDER | FACE 2 FACE: BERLÍN",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3632,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-21T22:32:50Z"
+    },
+    {
+      "videoId": "QmpwuNu9wfE",
+      "title": "FERNANDA MARTINS F2F LUKAS | FACE 2 FACE: EUSKADI ARENA | SCHRANZ SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 4574,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-25T17:00:06Z"
+    },
+    {
+      "videoId": "WvyvwlowHWM",
+      "title": "Midnight Shift - ¥ØU$UK€ ¥UK1MAT$U | HÖR - Nov 19 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3258,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-11-19T20:01:31Z"
+    },
+    {
+      "videoId": "FdOfhuYW_OI",
+      "title": "Griessmuehle - Tham / December 31 / 3pm-4pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3615,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-01-03T15:33:09Z"
+    },
+    {
+      "videoId": "AJ7lbqyLbX8",
+      "title": "SPFDJ / April 2 / 6pm-7pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3258,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-04-02T17:05:06Z"
+    },
+    {
+      "videoId": "GG2IQguY-J0",
+      "title": "TTT X HÖR - Ellen Allien / April 4 / 10pm-11pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 5010,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-04-04T21:42:48Z"
+    },
+    {
+      "videoId": "mCAj7oY-5AQ",
+      "title": "Nikolina at HÖR Berlin. Full set’s up in our library!",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 25,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-30T16:49:49Z"
+    },
+    {
+      "videoId": "PuD4GeAw4ps",
+      "title": "DRIFT KYIV - SUPERGLOSS | HÖR - Mar 1 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3151,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-03-01T21:26:05Z"
+    },
+    {
+      "videoId": "XC68z6vHwpQ",
+      "title": "Brvtal Vision - Brutalismus 3000 (LIVE) / December 15 / 9pm-10pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3698,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-12-15T21:18:34Z"
+    },
+    {
+      "videoId": "7CXp2EaRaIU",
+      "title": "andré dancekowski | HÖR - November 6 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3277,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-11-07T05:09:52Z"
+    },
+    {
+      "videoId": "6gRXToZhO1A",
+      "title": "TBA - Nikolina | HÖR - September 11 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3334,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-11T20:10:56Z"
+    },
+    {
+      "videoId": "qhqGGCbQEuI",
+      "title": "¥ØU$UK€ ¥UK1MAT$U | HÖR - Sep 20 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3284,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-09-20T18:04:57Z"
+    },
+    {
+      "videoId": "ngCR1aZZo_A",
+      "title": "Live From Earth Klub - horsegiirL | HÖR - Apr 14 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3344,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-04-14T20:21:37Z"
+    },
+    {
+      "videoId": "vBQFcUTm8dA",
+      "title": "FUNK TRIBU | HÖR - Feb 1 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3177,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-02-01T15:58:47Z"
+    },
+    {
+      "videoId": "tmmkQaqxDbw",
+      "title": "FACE 2 FACE TV - Adrián Mills F2F Cloudy | HÖR - May 8 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3406,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-08T19:10:18Z"
+    },
+    {
+      "videoId": "aEFTvzr23lA",
+      "title": "FACE 2 FACE TV - Pastis, Buenri & Sisu | HÖR - May 8 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3562,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-08T20:18:27Z"
+    },
+    {
+      "videoId": "BQU3fsEhINM",
+      "title": "Dana Montana | HÖR - Jan 6 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3196,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-01-06T19:00:26Z"
+    },
+    {
+      "videoId": "9va7JOos9GQ",
+      "title": "240 KMH - SERAFINA | HÖR - December 17 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3185,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-17T20:07:25Z"
+    },
+    {
+      "videoId": "MoyZRbodpWg",
+      "title": "Keinemusik - Adam Port | HÖR - Mar 2 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3253,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-03-02T20:17:53Z"
+    },
+    {
+      "videoId": "qBy5thgUrtY",
+      "title": "Deborah De Luca | HÖR - September 16 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3284,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-16T17:05:31Z"
+    },
+    {
+      "videoId": "5lthiQoQiRA",
+      "title": "Herrensauna - SPFDJ / July 25 / 9pm-10pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3507,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-07-25T20:19:32Z"
+    },
+    {
+      "videoId": "c3ujKbS-nmU",
+      "title": "Dekmantel - Interplanetary Criminal | HÖR - Aug 5 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3369,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-09-16T11:00:34Z"
+    },
+    {
+      "videoId": "volq_3_aU_Y",
+      "title": "Goldie | HÖR - Apr 1 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3354,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-04-01T18:01:47Z"
+    },
+    {
+      "videoId": "nEL1SWIX_9k",
+      "title": "Go Hard or Go Hardcore - Mindmistake | HÖR - April 25 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3361,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-04-25T20:30:40Z"
+    },
+    {
+      "videoId": "Q3GRfPUO_Ok",
+      "title": "Egyptian Lover (HYBRID) | HÖR - November 16 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3540,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-16T16:16:48Z"
+    },
+    {
+      "videoId": "8Rda0dcsBj0",
+      "title": "240 KMH - Alycia Bezgo | HÖR - March 4 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3305,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-04T18:16:00Z"
+    },
+    {
+      "videoId": "ry9hngD4L6g",
+      "title": "Marlon Hoffstadt | HÖR - Feb 1 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3379,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-02-01T18:00:24Z"
+    },
+    {
+      "videoId": "AOzdoA35oY0",
+      "title": "Adrenaline - KUKO | HÖR - October 29 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3281,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-29T19:04:39Z"
+    },
+    {
+      "videoId": "9iXiFk85jUc",
+      "title": "Sara Delirio | HÖR - May 23 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3306,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-23T20:14:45Z"
+    },
+    {
+      "videoId": "Ah_yLfJ1b_8",
+      "title": "2 years later... ¥ØU$UK€ ¥UK1MAT$U still killing it! 🔥",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 53,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-22T12:50:25Z"
+    },
+    {
+      "videoId": "vmkGIHMgkaM",
+      "title": "XONE Exclusive - SaltySis | HÖR - October 9 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3304,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-09T16:05:33Z"
+    },
+    {
+      "videoId": "Bzam3IsHVzs",
+      "title": "KLOUD | HÖR - December 19 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3272,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-19T21:36:08Z"
+    },
+    {
+      "videoId": "oA5pKO-l-B0",
+      "title": "Lúcia Lu | HÖR - May 25 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3285,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-05-25T19:19:20Z"
+    },
+    {
+      "videoId": "75SJUGH8pwQ",
+      "title": "IKKIMEL x Drunken Masters | HÖR - July 7 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3212,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-07-07T19:10:36Z"
+    },
+    {
+      "videoId": "1Ndhb2BJyME",
+      "title": "Mama Told Ya - Anetha | HÖR - Jun 17 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3343,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-06-17T20:44:16Z"
+    },
+    {
+      "videoId": "4SmWmuDdtAA",
+      "title": "BRENN. X Roots - Lúcia Lu / June 5 / 8pm-9pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3327,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-06-05T19:13:07Z"
+    },
+    {
+      "videoId": "rY8drrmx4k4",
+      "title": "Nikolina | HÖR x Technoabteil @ Zürich Street Parade - 9 August / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 2623,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-08-30T12:00:06Z"
+    },
+    {
+      "videoId": "mDrsfgPTmuI",
+      "title": "Risa Taniguchi | HÖR - Mar 31 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3359,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-03-31T19:18:47Z"
+    },
+    {
+      "videoId": "MQ6VeT6IDos",
+      "title": "DNA Munich - Ś T È F K A | HÖR - September 19 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3312,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-19T20:14:55Z"
+    },
+    {
+      "videoId": "vFesUJeWitI",
+      "title": "Traumer | HÖR - July 2 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3335,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-02T18:10:17Z"
+    },
+    {
+      "videoId": "A1omqHbZKqg",
+      "title": "Cruelmachine - Elen Payne | HÖR - July 17 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3352,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-18T07:11:45Z"
+    },
+    {
+      "videoId": "wLwooCfQlko",
+      "title": "Isabelle Beaucamp | HÖR - February 15 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3283,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-02-15T19:04:11Z"
+    },
+    {
+      "videoId": "W3JwpdmzbZg",
+      "title": "Home Again - Desiree Falessi | HÖR - December 11 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3279,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-11T19:05:48Z"
+    },
+    {
+      "videoId": "84HcLDfx0dM",
+      "title": "BIIA | HÖR - April 10 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3424,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-04-10T20:15:18Z"
+    },
+    {
+      "videoId": "4hufZ4C3Gq4",
+      "title": "DANIQUE at HÖR Berlin. Full set’s up in our library!",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 36,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-16T11:37:40Z"
+    },
+    {
+      "videoId": "qG0cTJHYTJY",
+      "title": "240 KMH - FUMI | HÖR - December 17 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3246,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-17T19:09:04Z"
+    },
+    {
+      "videoId": "TUX_vR60RqQ",
+      "title": "The Brvtalist - Melanie Havens / February 26 / 5pm-6pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3603,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-02-27T14:15:06Z"
+    },
+    {
+      "videoId": "Th79WnaHxDc",
+      "title": "Spandau20 - Elli Acula | HÖR - Nov 17 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3335,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-11-17T20:20:14Z"
+    },
+    {
+      "videoId": "SSRG2-NmdjI",
+      "title": "Nikolina at HÖR. Full set’s up in our library!",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 41,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-23T16:14:04Z"
+    },
+    {
+      "videoId": "4pcvHwtKTqM",
+      "title": "Second Sight - Pablo Bozzi B2B Reka / March 16 / 6pm-7pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3463,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-03-16T18:08:06Z"
+    },
+    {
+      "videoId": "ZtznhJ3uujs",
+      "title": "Juggling three channels 🤹‍♀️ #dj #electronicmusic #hörberlin #shorts #live",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 60,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-20T09:13:12Z"
+    },
+    {
+      "videoId": "8tjwBzvo8Iw",
+      "title": "Mandragora | HÖR - June 25 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3327,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-06-25T17:05:36Z"
+    },
+    {
+      "videoId": "Ch0QL50wLvk",
+      "title": "IMPULS - Klangkuenstler / June 18 / 5pm-6pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3148,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-06-18T16:08:42Z"
+    },
+    {
+      "videoId": "FGh2sFg8wUY",
+      "title": "KAOS - Héctor Oaks | HÖR - May 24 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3242,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-05-24T17:09:06Z"
+    },
+    {
+      "videoId": "cfvPH6TT_Ag",
+      "title": "Night Service - Yanamaste | HÖR - Jun 29 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3174,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-06-29T18:05:55Z"
+    },
+    {
+      "videoId": "Cyj6o7XM958",
+      "title": "ULTRANOVA - Carmen Electro | HÖR - November 5 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3334,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-11-05T19:07:16Z"
+    },
+    {
+      "videoId": "KDefWQutA9w",
+      "title": "D.A.V.E. The Drummer | HÖR - March 29 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3345,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-03-29T21:12:48Z"
+    },
+    {
+      "videoId": "6M6bmm1N2eY",
+      "title": "madwoman | HÖR - January 27 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 2800,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-27T20:38:37Z"
+    },
+    {
+      "videoId": "8tbNmzrJAWY",
+      "title": "Sarah Sommers (LIVE) | HÖR - August 14 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3000,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-08-14T17:05:57Z"
+    },
+    {
+      "videoId": "7zuQwnOKtiI",
+      "title": "Takaaki Itoh | HÖR   May 9 : 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3342,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-05-09T22:25:08Z"
+    },
+    {
+      "videoId": "opjOONIxoVA",
+      "title": "Lucinee | HÖR - August 5 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3117,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-08-05T20:12:23Z"
+    },
+    {
+      "videoId": "K0ydPGUqygk",
+      "title": "Buenri | HÖR @ Monegros Desert Festival - 25 July / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3473,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-27T19:00:08Z"
+    },
+    {
+      "videoId": "Rgv6K2T6yQw",
+      "title": "Ultrasozial - Tham | HÖR - September 3 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3156,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-04T04:04:43Z"
+    },
+    {
+      "videoId": "AkPXMsfvyS8",
+      "title": "Nastia | HÖR - September 3 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3312,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-03T20:04:14Z"
+    },
+    {
+      "videoId": "nPMUnkqewds",
+      "title": "Kenny Larkin | HÖR - August 26 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3346,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-08-26T19:13:23Z"
+    },
+    {
+      "videoId": "37AxHNZeN1Q",
+      "title": "DJ MARIA.   | HÖR - Sep 27 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3345,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-09-28T08:50:38Z"
+    },
+    {
+      "videoId": "MtPmHkGKFko",
+      "title": "Shaleen | HÖR - December 3 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3305,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-03T21:10:17Z"
+    },
+    {
+      "videoId": "O0Xivzw5N6Q",
+      "title": "Chiri | HÖR - April 2 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3337,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-02T17:20:25Z"
+    },
+    {
+      "videoId": "xda6KAXJESo",
+      "title": "Krackk | HÖR - January 11 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3364,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-11T20:09:53Z"
+    },
+    {
+      "videoId": "b-4M9LFA_zU",
+      "title": "Frederic. B2B HiTMiLØW | HÖR - December 16 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3381,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-17T09:26:15Z"
+    },
+    {
+      "videoId": "wD1guAusmEw",
+      "title": "Drei Vinyl - Pergo, DLV & David Moleon | HÖR - October 29 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 6555,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-30T05:01:18Z"
+    },
+    {
+      "videoId": "LMLPzMDNUnM",
+      "title": "Forello (LIVE) | HÖR - October 16 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3318,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-17T02:59:06Z"
+    },
+    {
+      "videoId": "xVUdh78avkw",
+      "title": "STEYA B2B Marcel Fengler | HÖR x Sennheiser Amsterdam Pop-up - October 21 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3362,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-26T06:07:45Z"
+    },
+    {
+      "videoId": "ctlIGyaZ8mA",
+      "title": "7CIRCLE | HÖR - January 28 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3295,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-01-28T21:31:12Z"
+    },
+    {
+      "videoId": "boqjoNdcZ_I",
+      "title": "IMF - Tarkno | HÖR - February 17 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3275,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-02-17T18:17:13Z"
+    },
+    {
+      "videoId": "hmgCyP2TOIw",
+      "title": "APOLONIA INVITES - Lúcia Lu | HÖR - April 4 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3326,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-04T19:09:15Z"
+    },
+    {
+      "videoId": "3EiqHw5EUt8",
+      "title": "DJ I.V. | HÖR - February 13 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3319,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-02-13T19:10:13Z"
+    },
+    {
+      "videoId": "5qsveObEd0g",
+      "title": "Cruelmachine - Alan Oldham | HÖR - August 19 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3327,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-08-19T18:08:45Z"
+    },
+    {
+      "videoId": "EhA97p9y_TE",
+      "title": "SEELEN - Norman Nodge | HÖR - April 14 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3321,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-14T19:22:59Z"
+    },
+    {
+      "videoId": "r346wmDB_QQ",
+      "title": "K.HAAZ | HÖR - April 30 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3221,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-04-30T20:08:52Z"
+    },
+    {
+      "videoId": "_S_xjmClc_U",
+      "title": "Dan Curtin | HÖR - January 24 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3337,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-01-25T09:23:50Z"
+    },
+    {
+      "videoId": "8ck2eo26lLs",
+      "title": "Reece Pritchard | HÖR - September 4 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3366,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-04T18:47:04Z"
+    },
+    {
+      "videoId": "mqz9HpVNSAQ",
+      "title": "SEELEN. - JANEIN | HÖR - December 27 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3280,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-27T21:05:53Z"
+    },
+    {
+      "videoId": "EV-_i_Z9fsU",
+      "title": "D-Knox | HÖR - March 2 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3344,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-03-03T07:10:32Z"
+    },
+    {
+      "videoId": "GvwtdC5N4fo",
+      "title": "SEELEN. - JANEIN B2B Fiedel | HÖR - August 20 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3356,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-08-20T18:15:26Z"
+    },
+    {
+      "videoId": "ytbSW8E1C5c",
+      "title": "Idu Berg | HÖR - November 10 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3297,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-10T19:09:45Z"
+    },
+    {
+      "videoId": "Xz1sMGVNPLI",
+      "title": "Amorphic | HÖR - November 15 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3316,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-16T06:00:06Z"
+    },
+    {
+      "videoId": "fclT4et6oAg",
+      "title": "FAKIGN (LIVE) | HÖR - December 22 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3331,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-23T06:01:35Z"
+    },
+    {
+      "videoId": "yEgV-alFoIU",
+      "title": "Courtesy / May 20 / 4pm-5pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3622,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-05-20T16:16:34Z"
+    },
+    {
+      "videoId": "YWGxn_qqfJs",
+      "title": "Club Heart Broken - Marlon Hoffstadt B2B Malugi | HÖR - Dec 10 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3192,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-12-10T20:57:12Z"
+    },
+    {
+      "videoId": "DvyyGCg-P8A",
+      "title": "Melt Takeover - DJ HEARTSTRING / November 10 / 7pm-8pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3216,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-11-10T19:06:46Z"
+    },
+    {
+      "videoId": "CXs931S3ZQU",
+      "title": "Armin van Buuren | HÖR x Sennheiser Amsterdam Livingroom - October 23 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3358,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-10-23T19:36:04Z"
+    },
+    {
+      "videoId": "2EmW6r5h-Kg",
+      "title": "Live From Earth Klub - ALCATRAZ | HÖR - Dec 15 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3645,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-12-15T17:03:47Z"
+    },
+    {
+      "videoId": "_qaxuzB97tI",
+      "title": "Part Time Killer | HÖR - May 16 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3281,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-05-17T07:35:52Z"
+    },
+    {
+      "videoId": "HXthADVGfec",
+      "title": "Paraçek feat. Sarah4k (HYBRID) | HÖR - September 25 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3315,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-25T19:06:03Z"
+    },
+    {
+      "videoId": "2h0GGyG3QGk",
+      "title": "ONLYTRANCE  - DJ Wasserfall | HÖR - August 13 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3253,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-08-14T06:24:34Z"
+    },
+    {
+      "videoId": "4GLj01TDz7o",
+      "title": "Pygments - ANGIE | HÖR - September 4 / 2026",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3357,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-05T02:58:14Z"
+    },
+    {
+      "videoId": "djg2bSTdSqA",
+      "title": "ONLYTRANCE  - DJ Traytex B2B ANTNK | HÖR - August 13 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3314,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-08-13T20:09:17Z"
+    },
+    {
+      "videoId": "3hCS4DC3p94",
+      "title": "SJ yellow | HÖR - July 4 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3199,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-04T20:18:57Z"
+    },
+    {
+      "videoId": "J0OqcFTUwUs",
+      "title": "Speedboys (LIVE) | HÖR - June 25 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3208,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-06-25T19:33:21Z"
+    },
+    {
+      "videoId": "BXDG3RBllEM",
+      "title": "Luna Club - DJ Sonnenbrand | HÖR - August 7 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3257,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-08-08T08:59:25Z"
+    },
+    {
+      "videoId": "kW5DYxmkmKk",
+      "title": "2HOT2PLAY | HÖR - October 1 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3313,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-01T18:06:14Z"
+    },
+    {
+      "videoId": "wWfbPM4Ipd8",
+      "title": "Driller x Riot Tapes - The Muffin Man | HÖR - October 8 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3328,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-10-09T05:00:42Z"
+    },
+    {
+      "videoId": "3rbLhjp23TI",
+      "title": "Matty Ralph | HÖR - October 8 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3319,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-08T19:02:42Z"
+    },
+    {
+      "videoId": "vlOJ0OsHymk",
+      "title": "Mika Heggemann | HÖR x Sennheiser Amsterdam Pop-up - October 22 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3341,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-23T07:11:42Z"
+    },
+    {
+      "videoId": "Vtxcc17UE0E",
+      "title": "Dolu | HÖR - March 19 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3271,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-19T18:07:17Z"
+    },
+    {
+      "videoId": "uVa9Ma2FBkk",
+      "title": "“A las mujeres nos exigen el doble para respetarnos” ft. Yahaira & Cristina | sábado histórico #082",
+      "channel": "Wololo Sound",
+      "durationSeconds": 6689,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 18,
+      "seriesKey": "sabado-historico",
+      "publishedAt": "2026-11-30T08:00:25Z"
+    },
+    {
+      "videoId": "18nxHAB1NzI",
+      "title": "“Es más difícil pinchar comercial que techno” ft. Luc Loren | sábado histórico #081",
+      "channel": "Wololo Sound",
+      "durationSeconds": 6766,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 18,
+      "seriesKey": "sabado-historico",
+      "publishedAt": "2026-11-23T08:00:37Z"
+    },
+    {
+      "videoId": "cI3-pltMXTU",
+      "title": "“Parar un año nos perjudicó, pero aprendimos mucho” ft. La Plazuela | sábado histórico #080",
+      "channel": "Wololo Sound",
+      "durationSeconds": 7495,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 18,
+      "seriesKey": "sabado-historico",
+      "publishedAt": "2026-11-16T08:00:08Z"
+    },
+    {
+      "videoId": "5nkO7MgFmN4",
+      "title": "“Muy pocos DJs de mi país tienen éxito fuera” ft. Catz ‘n Dogz | sábado histórico #079",
+      "channel": "Wololo Sound",
+      "durationSeconds": 7215,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 18,
+      "seriesKey": "sabado-historico",
+      "publishedAt": "2026-11-09T08:00:13Z"
+    },
+    {
+      "videoId": "uiPVsp88BEQ",
+      "title": "“Nuestro cartel más caro fue el que más hate tuvo” ft. Marino González | sábado histórico #078",
+      "channel": "Wololo Sound",
+      "durationSeconds": 7769,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 18,
+      "seriesKey": "sabado-historico",
+      "publishedAt": "2026-11-03T09:22:02Z"
+    },
+    {
+      "videoId": "o-DpUhbtUh8",
+      "title": "SHAKE ROOM | 4X06 | La cara oculta de la industria DJ, los cachés y las agencias w/ CATO ANAYA",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3321,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-11-26T15:00:08Z"
+    },
+    {
+      "videoId": "S8iNZv9KjuU",
+      "title": "SHAKE ROOM | 4X05 | ¿Talento, contactos o dinero? La realidad de ser DJ w/ MANU BS",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3371,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-11-19T15:00:14Z"
+    },
+    {
+      "videoId": "wVbyzodzt7I",
+      "title": "SHAKE ROOM | 4X04 | Abrirte camino como DJ: contactos, comunidad y constancia w/ CARLOS CHAPARRO",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3024,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-11-12T15:00:24Z"
+    },
+    {
+      "videoId": "u_dWKQoTMSE",
+      "title": "SHAKE ROOM | 4X03 | LO QUE ME SALE DEL PEN, una década de radio, música y recuerdos w/ DJ NEIL",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3101,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-11-05T15:00:14Z"
+    },
+    {
+      "videoId": "L_AQ_Fvu20g",
+      "title": "SHAKE ROOM | 4X02 | De la cabina a los grandes sellos y el futuro de los productores w/ DARÍO NÚÑEZ",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3439,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-10-29T15:00:24Z"
+    }
+  ]
+}
