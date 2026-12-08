@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:13:28.108904+00:00",
+  "updatedAt": "2026-12-08T21:35:47.696027+00:00",
   "refreshDays": 10,
   "timezone": "Europe/Madrid",
   "festivals": [
@@ -22,6 +22,16 @@
           "publishedAt": "2026-07-30T13:00:06Z"
         },
         {
+          "videoId": "JCf3cx9edOI",
+          "title": "Tomorrowland Brasil 2025 | Aftermovie",
+          "channel": "Tomorrowland",
+          "durationSeconds": 573,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2025-11-13T16:00:06Z"
+        },
+        {
           "videoId": "ryIz5jiT6Pc",
           "title": "Tomorrowland Belgium 2025 l Official Aftermovie",
           "channel": "Tomorrowland",
@@ -40,26 +50,6 @@
           "scheduledHour": -1,
           "seriesKey": "",
           "publishedAt": "2025-04-23T12:59:31Z"
-        },
-        {
-          "videoId": "JCf3cx9edOI",
-          "title": "Tomorrowland Brasil 2025 | Aftermovie",
-          "channel": "Tomorrowland",
-          "durationSeconds": 573,
-          "groupTitle": "AFTERMOVIE",
-          "scheduledHour": -1,
-          "seriesKey": "",
-          "publishedAt": "2025-11-13T16:00:06Z"
-        },
-        {
-          "videoId": "JCf3cx9edOI",
-          "title": "Tomorrowland Brasil 2025 | Aftermovie",
-          "channel": "Tomorrowland",
-          "durationSeconds": 573,
-          "groupTitle": "AFTERMOVIE",
-          "scheduledHour": -1,
-          "seriesKey": "",
-          "publishedAt": "2025-11-13T16:00:06Z"
         }
       ]
     },
@@ -69,7 +59,7 @@
       "channelId": "UCX9fOfRkHANZM8iFWhMSpNg",
       "channel": "UMF TV",
       "url": "https://www.youtube.com/channel/UCX9fOfRkHANZM8iFWhMSpNg",
-      "videos": 45,
+      "videos": 48,
       "aftermovies": [
         {
           "videoId": "CPjoU45Mq0s",
@@ -80,6 +70,26 @@
           "scheduledHour": -1,
           "seriesKey": "",
           "publishedAt": "2026-11-04T23:33:36Z"
+        },
+        {
+          "videoId": "nlJXzw1aAvI",
+          "title": "ULTRA PERU 2026 - Official Aftermovie",
+          "channel": "UMF TV",
+          "durationSeconds": 204,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-12-04T19:00:11Z"
+        },
+        {
+          "videoId": "VsS1AHu8iSU",
+          "title": "THE ULTRA EUROPE ODYSSEY - Official 2026 Aftermovie",
+          "channel": "UMF TV",
+          "durationSeconds": 646,
+          "groupTitle": "AFTERMOVIE",
+          "scheduledHour": -1,
+          "seriesKey": "",
+          "publishedAt": "2026-12-03T14:00:07Z"
         },
         {
           "videoId": "xkup8fS3rRI",
@@ -219,7 +229,7 @@
       "channelId": "UCtDZAOT4YUUrPO0LR0qHLHg",
       "channel": "Dominator",
       "url": "https://www.youtube.com/channel/UCtDZAOT4YUUrPO0LR0qHLHg",
-      "videos": 38,
+      "videos": 39,
       "aftermovies": [
         {
           "videoId": "3z75XIM4oeA",
@@ -515,34 +525,14 @@
       "publishedAt": "2026-07-30T13:00:06Z"
     },
     {
-      "videoId": "AtdnWYqbMwc",
-      "title": "Tomorrowland Belgium 2016 | Official Aftermovie",
+      "videoId": "JCf3cx9edOI",
+      "title": "Tomorrowland Brasil 2025 | Aftermovie",
       "channel": "Tomorrowland",
-      "durationSeconds": 1388,
+      "durationSeconds": 573,
       "groupTitle": "AFTERMOVIE",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2016-08-05T12:01:18Z"
-    },
-    {
-      "videoId": "DCGKemPaScw",
-      "title": "Boris Brejcha WE2 | Tomorrowland 2024",
-      "channel": "Tomorrowland",
-      "durationSeconds": 3453,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2024-07-29T15:00:14Z"
-    },
-    {
-      "videoId": "mWvdsMwnGmM",
-      "title": "Charlotte de Witte | Tomorrowland Belgium 2018",
-      "channel": "Tomorrowland",
-      "durationSeconds": 3348,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2018-07-20T22:46:18Z"
+      "publishedAt": "2025-11-13T16:00:06Z"
     },
     {
       "videoId": "UWb5Qc-fBvk",
@@ -555,6 +545,26 @@
       "publishedAt": "2012-09-10T12:59:18Z"
     },
     {
+      "videoId": "cUhPA5qIxDQ",
+      "title": "Tomorrowland 2013 | official aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 2000,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2013-09-11T18:00:00Z"
+    },
+    {
+      "videoId": "M7CdTAiaLes",
+      "title": "Tomorrowland 2011 | official aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 828,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2011-08-29T15:38:49Z"
+    },
+    {
       "videoId": "NtDG-Cnj-pw",
       "title": "Tomorrowland 2014 | official aftermovie",
       "channel": "Tomorrowland",
@@ -565,6 +575,36 @@
       "publishedAt": "2014-09-16T14:00:10Z"
     },
     {
+      "videoId": "HuAxVfZasUk",
+      "title": "Tomorrowland 2015 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1153,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2015-09-15T18:34:03Z"
+    },
+    {
+      "videoId": "AtdnWYqbMwc",
+      "title": "Tomorrowland Belgium 2016 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1388,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-08-05T12:01:18Z"
+    },
+    {
+      "videoId": "mWvdsMwnGmM",
+      "title": "Charlotte de Witte | Tomorrowland Belgium 2018",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3348,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2018-07-20T22:46:18Z"
+    },
+    {
       "videoId": "HkyVTxH2fIM",
       "title": "Tomorrowland Belgium 2018 | Official Aftermovie",
       "channel": "Tomorrowland",
@@ -573,26 +613,6 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2018-07-31T16:55:26Z"
-    },
-    {
-      "videoId": "ryIz5jiT6Pc",
-      "title": "Tomorrowland Belgium 2025 l Official Aftermovie",
-      "channel": "Tomorrowland",
-      "durationSeconds": 1009,
-      "groupTitle": "AFTERMOVIE",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-07-29T15:00:07Z"
-    },
-    {
-      "videoId": "NsBiI-LyVm4",
-      "title": "Paul Kalkbrenner | Tomorrowland 2023",
-      "channel": "Tomorrowland",
-      "durationSeconds": 7079,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2023-07-31T15:00:30Z"
     },
     {
       "videoId": "gvgSJ1-eTcc",
@@ -615,6 +635,36 @@
       "publishedAt": "2018-07-28T09:11:02Z"
     },
     {
+      "videoId": "t-3ErVKHgl4",
+      "title": "Tomorrowland Belgium 2023 | Official Aftermovie",
+      "channel": "Tomorrowland",
+      "durationSeconds": 1380,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-11-02T14:00:12Z"
+    },
+    {
+      "videoId": "NsBiI-LyVm4",
+      "title": "Paul Kalkbrenner | Tomorrowland 2023",
+      "channel": "Tomorrowland",
+      "durationSeconds": 7079,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-07-31T15:00:30Z"
+    },
+    {
+      "videoId": "DCGKemPaScw",
+      "title": "Boris Brejcha WE2 | Tomorrowland 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3453,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-29T15:00:14Z"
+    },
+    {
       "videoId": "hKPNFBxbXJE",
       "title": "Paul Kalkbrenner at Mainstage | Tomorrowland Winter 2022",
       "channel": "Tomorrowland",
@@ -625,44 +675,14 @@
       "publishedAt": "2022-03-28T09:19:45Z"
     },
     {
-      "videoId": "M7CdTAiaLes",
-      "title": "Tomorrowland 2011 | official aftermovie",
+      "videoId": "ryIz5jiT6Pc",
+      "title": "Tomorrowland Belgium 2025 l Official Aftermovie",
       "channel": "Tomorrowland",
-      "durationSeconds": 828,
+      "durationSeconds": 1009,
       "groupTitle": "AFTERMOVIE",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2011-08-29T15:38:49Z"
-    },
-    {
-      "videoId": "HuAxVfZasUk",
-      "title": "Tomorrowland 2015 | Official Aftermovie",
-      "channel": "Tomorrowland",
-      "durationSeconds": 1153,
-      "groupTitle": "AFTERMOVIE",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2015-09-15T18:34:03Z"
-    },
-    {
-      "videoId": "cUhPA5qIxDQ",
-      "title": "Tomorrowland 2013 | official aftermovie",
-      "channel": "Tomorrowland",
-      "durationSeconds": 2000,
-      "groupTitle": "AFTERMOVIE",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2013-09-11T18:00:00Z"
-    },
-    {
-      "videoId": "t-3ErVKHgl4",
-      "title": "Tomorrowland Belgium 2023 | Official Aftermovie",
-      "channel": "Tomorrowland",
-      "durationSeconds": 1380,
-      "groupTitle": "AFTERMOVIE",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2023-11-02T14:00:12Z"
+      "publishedAt": "2025-07-29T15:00:07Z"
     },
     {
       "videoId": "GKU-cL-heOg",
@@ -743,6 +763,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2025-07-29T15:00:31Z"
+    },
+    {
+      "videoId": "z4DhwEKsURY",
+      "title": "Charlotte de Witte | Tomorrowland 2022 - WE1 Atmosphere",
+      "channel": "Tomorrowland",
+      "durationSeconds": 7025,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-08-02T14:52:45Z"
     },
     {
       "videoId": "LbHM-cSSn74",
@@ -955,16 +985,6 @@
       "publishedAt": "2025-09-05T15:00:02Z"
     },
     {
-      "videoId": "JCf3cx9edOI",
-      "title": "Tomorrowland Brasil 2025 | Aftermovie",
-      "channel": "Tomorrowland",
-      "durationSeconds": 573,
-      "groupTitle": "AFTERMOVIE",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-11-13T16:00:06Z"
-    },
-    {
       "videoId": "CPjoU45Mq0s",
       "title": "ULTRA AUSTRALIA 2026 - Official Aftermovie",
       "channel": "UMF TV",
@@ -973,6 +993,26 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-11-04T23:33:36Z"
+    },
+    {
+      "videoId": "nlJXzw1aAvI",
+      "title": "ULTRA PERU 2026 - Official Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 204,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-12-04T19:00:11Z"
+    },
+    {
+      "videoId": "VsS1AHu8iSU",
+      "title": "THE ULTRA EUROPE ODYSSEY - Official 2026 Aftermovie",
+      "channel": "UMF TV",
+      "durationSeconds": 646,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-12-03T14:00:07Z"
     },
     {
       "videoId": "xkup8fS3rRI",
@@ -1413,6 +1453,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2016-08-01T10:30:43Z"
+    },
+    {
+      "videoId": "eH33ol5CtKQ",
+      "title": "ULTRA JAPAN 2018 (Official 4K Aftermovie)",
+      "channel": "UMF TV",
+      "durationSeconds": 491,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-05-16T08:59:10Z"
     },
     {
       "videoId": "VBmmNCP2Cds",
@@ -2053,6 +2103,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2024-07-04T17:00:08Z"
+    },
+    {
+      "videoId": "totfqH7oWmU",
+      "title": "Partyraiser vs DRS @ We Will Prevail 2021 - The Spectacle | Dominator Festival",
+      "channel": "Dominator",
+      "durationSeconds": 1677,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-10-18T10:00:34Z"
     },
     {
       "videoId": "K7jIKyOJy0o",
@@ -2945,14 +3005,14 @@
       "publishedAt": "2026-11-25T17:00:23Z"
     },
     {
-      "videoId": "C9upbZDRRek",
-      "title": "Goutte2mere @ Château Perché 2026",
+      "videoId": "Rd56mKt2dXI",
+      "title": "Hochiwah @ Château Perché 2026",
       "channel": "Perchépolis",
-      "durationSeconds": 3107,
+      "durationSeconds": 2888,
       "groupTitle": "LIVE SET",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2026-11-25T17:00:12Z"
+      "publishedAt": "2026-11-25T17:00:25Z"
     },
     {
       "videoId": "inVblmjctSc",
@@ -2965,14 +3025,14 @@
       "publishedAt": "2026-11-25T17:00:18Z"
     },
     {
-      "videoId": "Rd56mKt2dXI",
-      "title": "Hochiwah @ Château Perché 2026",
+      "videoId": "C9upbZDRRek",
+      "title": "Goutte2mere @ Château Perché 2026",
       "channel": "Perchépolis",
-      "durationSeconds": 2888,
+      "durationSeconds": 3107,
       "groupTitle": "LIVE SET",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2026-11-25T17:00:25Z"
+      "publishedAt": "2026-11-25T17:00:12Z"
     },
     {
       "videoId": "z5M1rBI0gzI",
@@ -3755,16 +3815,6 @@
       "publishedAt": "2025-11-20T17:00:24Z"
     },
     {
-      "videoId": "5NJ6IszT4a4",
-      "title": "FENIM0RE | Glitch Festival 2026",
-      "channel": "Glitch Festival",
-      "durationSeconds": 7300,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2026-09-07T15:00:06Z"
-    },
-    {
       "videoId": "4hnddu-3b7Y",
       "title": "Daria Kolosova | Glitch Festival 2026",
       "channel": "Glitch Festival",
@@ -3773,6 +3823,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-10-05T16:00:08Z"
+    },
+    {
+      "videoId": "5NJ6IszT4a4",
+      "title": "FENIM0RE | Glitch Festival 2026",
+      "channel": "Glitch Festival",
+      "durationSeconds": 7300,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-09-07T15:00:06Z"
     },
     {
       "videoId": "GPChcSMqtMk",
@@ -4065,16 +4125,6 @@
       "publishedAt": "2026-04-13T16:00:06Z"
     },
     {
-      "videoId": "LEeqD6MqHis",
-      "title": "KITTI KAY F2F TECHNOKOOL | FACE 2 FACE: BUDAPEST | FULL HARDTECHNO SET",
-      "channel": "F2F DIGITAL TV",
-      "durationSeconds": 3759,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-09-10T16:00:06Z"
-    },
-    {
       "videoId": "ZgfbjCjb7ng",
       "title": "KUKO F2F ADRIÁN MILLS // FACE 2 FACE - UNREAL SPECIAL // BOOTSHAUS COLOGNE",
       "channel": "F2F DIGITAL TV",
@@ -4083,6 +4133,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2025-01-10T14:00:05Z"
+    },
+    {
+      "videoId": "LEeqD6MqHis",
+      "title": "KITTI KAY F2F TECHNOKOOL | FACE 2 FACE: BUDAPEST | FULL HARDTECHNO SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3759,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-10T16:00:06Z"
     },
     {
       "videoId": "U9HGrnKjl1I",
@@ -4175,16 +4235,6 @@
       "publishedAt": "2025-11-05T17:00:06Z"
     },
     {
-      "videoId": "AjOzGyevQ5U",
-      "title": "KUKO F2F KANDER | FACE 2 FACE: BERLIN",
-      "channel": "F2F DIGITAL TV",
-      "durationSeconds": 3713,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2024-07-23T14:00:06Z"
-    },
-    {
       "videoId": "FthTN86C9Xg",
       "title": "CHARLEEN HERZIG F2F PARACEK | FACE 2 FACE X OST: NATUR ONE | HARD BOUNCE SET",
       "channel": "F2F DIGITAL TV",
@@ -4193,6 +4243,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-08-12T16:00:06Z"
+    },
+    {
+      "videoId": "AjOzGyevQ5U",
+      "title": "KUKO F2F KANDER | FACE 2 FACE: BERLIN",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 3713,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-07-23T14:00:06Z"
     },
     {
       "videoId": "P-FnSduDah4",
@@ -4335,16 +4395,6 @@
       "publishedAt": "2020-01-03T15:33:09Z"
     },
     {
-      "videoId": "AJ7lbqyLbX8",
-      "title": "SPFDJ / April 2 / 6pm-7pm",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3258,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2021-04-02T17:05:06Z"
-    },
-    {
       "videoId": "GG2IQguY-J0",
       "title": "TTT X HÖR - Ellen Allien / April 4 / 10pm-11pm",
       "channel": "HÖR BERLIN",
@@ -4413,16 +4463,6 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2023-09-20T18:04:57Z"
-    },
-    {
-      "videoId": "ngCR1aZZo_A",
-      "title": "Live From Earth Klub - horsegiirL | HÖR - Apr 14 / 2022",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3344,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2022-04-14T20:21:37Z"
     },
     {
       "videoId": "vBQFcUTm8dA",
@@ -4585,6 +4625,16 @@
       "publishedAt": "2025-05-23T20:14:45Z"
     },
     {
+      "videoId": "zCueHvM4RCA",
+      "title": "Ogazón / September 9 / 5pm-6pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3613,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-09-09T16:06:02Z"
+    },
+    {
       "videoId": "Ah_yLfJ1b_8",
       "title": "2 years later... ¥ØU$UK€ ¥UK1MAT$U still killing it! 🔥",
       "channel": "HÖR BERLIN",
@@ -4645,16 +4695,6 @@
       "publishedAt": "2023-06-17T20:44:16Z"
     },
     {
-      "videoId": "4SmWmuDdtAA",
-      "title": "BRENN. X Roots - Lúcia Lu / June 5 / 8pm-9pm",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3327,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2021-06-05T19:13:07Z"
-    },
-    {
       "videoId": "rY8drrmx4k4",
       "title": "Nikolina | HÖR x Technoabteil @ Zürich Street Parade - 9 August / 2025",
       "channel": "HÖR BERLIN",
@@ -4673,16 +4713,6 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2023-03-31T19:18:47Z"
-    },
-    {
-      "videoId": "MQ6VeT6IDos",
-      "title": "DNA Munich - Ś T È F K A | HÖR - September 19 / 2025",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3312,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-09-19T20:14:55Z"
     },
     {
       "videoId": "vFesUJeWitI",
@@ -4745,26 +4775,6 @@
       "publishedAt": "2025-10-16T11:37:40Z"
     },
     {
-      "videoId": "qG0cTJHYTJY",
-      "title": "240 KMH - FUMI | HÖR - December 17 / 2024",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3246,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2024-12-17T19:09:04Z"
-    },
-    {
-      "videoId": "TUX_vR60RqQ",
-      "title": "The Brvtalist - Melanie Havens / February 26 / 5pm-6pm",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3603,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2020-02-27T14:15:06Z"
-    },
-    {
       "videoId": "Th79WnaHxDc",
       "title": "Spandau20 - Elli Acula | HÖR - Nov 17 / 2022",
       "channel": "HÖR BERLIN",
@@ -4785,16 +4795,6 @@
       "publishedAt": "2025-11-23T16:14:04Z"
     },
     {
-      "videoId": "4pcvHwtKTqM",
-      "title": "Second Sight - Pablo Bozzi B2B Reka / March 16 / 6pm-7pm",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3463,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2021-03-16T18:08:06Z"
-    },
-    {
       "videoId": "ZtznhJ3uujs",
       "title": "Juggling three channels 🤹‍♀️ #dj #electronicmusic #hörberlin #shorts #live",
       "channel": "HÖR BERLIN",
@@ -4813,6 +4813,66 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-06-25T17:05:36Z"
+    },
+    {
+      "videoId": "5hyOLrn7JlA",
+      "title": "10 Years Selected - Part Time Killer B2B Cara Elizabeth | HÖR - September 24 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3358,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-09-24T16:06:03Z"
+    },
+    {
+      "videoId": "uJbQNtDPcvc",
+      "title": "AnGy KoRe B2B Gabriel Padrevita / February 24 / 5pm-6pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3282,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2021-02-24T17:00:28Z"
+    },
+    {
+      "videoId": "zkO0xHTXV7I",
+      "title": "Patrick Mason | HÖR - Jun 14 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3300,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-06-14T20:08:16Z"
+    },
+    {
+      "videoId": "e47mfhwFwuo",
+      "title": "Héctor Oaks | HÖR - May 19 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3354,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-19T20:16:56Z"
+    },
+    {
+      "videoId": "KNZMHqb24qM",
+      "title": "Deborah De Luca at HÖR Berlin. Full set’s up in our library!",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 27,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-10-04T21:05:05Z"
+    },
+    {
+      "videoId": "r6Ve47lJ-PA",
+      "title": "Dekmantel - Avalon Emerson | HÖR - Aug 6 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3387,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-09-17T11:00:39Z"
     },
     {
       "videoId": "Ch0QL50wLvk",
@@ -5125,6 +5185,16 @@
       "publishedAt": "2025-12-27T21:05:53Z"
     },
     {
+      "videoId": "8CZQNBYc_oc",
+      "title": "Keith Tucker DJ K1 | HÖR - October 19 / 2023",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3180,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-10-20T07:06:52Z"
+    },
+    {
       "videoId": "EV-_i_Z9fsU",
       "title": "D-Knox | HÖR - March 2 / 2024",
       "channel": "HÖR BERLIN",
@@ -5355,6 +5425,16 @@
       "publishedAt": "2025-03-19T18:07:17Z"
     },
     {
+      "videoId": "PI0JH0iEuys",
+      "title": "“Estamos muy lejos de ganar mucho dinero en Oro Viejo” ft. DJ Nano | sábado histórico #083",
+      "channel": "Wololo Sound",
+      "durationSeconds": 5820,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 18,
+      "seriesKey": "sabado-historico",
+      "publishedAt": "2026-12-07T08:00:17Z"
+    },
+    {
       "videoId": "uVa9Ma2FBkk",
       "title": "“A las mujeres nos exigen el doble para respetarnos” ft. Yahaira & Cristina | sábado histórico #082",
       "channel": "Wololo Sound",
@@ -5395,14 +5475,14 @@
       "publishedAt": "2026-11-09T08:00:13Z"
     },
     {
-      "videoId": "uiPVsp88BEQ",
-      "title": "“Nuestro cartel más caro fue el que más hate tuvo” ft. Marino González | sábado histórico #078",
-      "channel": "Wololo Sound",
-      "durationSeconds": 7769,
+      "videoId": "zBntlOwfMAA",
+      "title": "SHAKE ROOM | 4X07 | ¿Por qué la mayoría de DJs NO TRIUNFAN? w/ SARA DE ARAÚJO",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3707,
       "groupTitle": "PODCAST",
-      "scheduledHour": 18,
-      "seriesKey": "sabado-historico",
-      "publishedAt": "2026-11-03T09:22:02Z"
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-12-03T15:00:01Z"
     },
     {
       "videoId": "o-DpUhbtUh8",
@@ -5443,16 +5523,6 @@
       "scheduledHour": 20,
       "seriesKey": "shake-room",
       "publishedAt": "2026-11-05T15:00:14Z"
-    },
-    {
-      "videoId": "L_AQ_Fvu20g",
-      "title": "SHAKE ROOM | 4X02 | De la cabina a los grandes sellos y el futuro de los productores w/ DARÍO NÚÑEZ",
-      "channel": "Madrid EDM",
-      "durationSeconds": 3439,
-      "groupTitle": "PODCAST",
-      "scheduledHour": 20,
-      "seriesKey": "shake-room",
-      "publishedAt": "2026-10-29T15:00:24Z"
     }
   ]
 }
