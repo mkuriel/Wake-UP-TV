@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:35:47.696027+00:00",
+  "updatedAt": "2026-12-18T13:30:11.694991+00:00",
   "refreshDays": 10,
   "timezone": "Europe/Madrid",
   "festivals": [
@@ -428,7 +428,7 @@
       "channelId": "UCzpoPAOGX_7Z4FsRjgWBGQQ",
       "channel": "Kappa FuturFestival",
       "url": "https://www.youtube.com/channel/UCzpoPAOGX_7Z4FsRjgWBGQQ",
-      "videos": 27,
+      "videos": 28,
       "aftermovies": [
         {
           "videoId": "z5M1rBI0gzI",
@@ -615,16 +615,6 @@
       "publishedAt": "2018-07-31T16:55:26Z"
     },
     {
-      "videoId": "gvgSJ1-eTcc",
-      "title": "Tomorrowland 2015 | Solomun",
-      "channel": "Tomorrowland",
-      "durationSeconds": 5464,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2015-08-10T10:05:39Z"
-    },
-    {
       "videoId": "MHTXEACrjFM",
       "title": "Paul Kalkbrenner | Tomorrowland Belgium 2018 W2",
       "channel": "Tomorrowland",
@@ -663,6 +653,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2024-07-29T15:00:14Z"
+    },
+    {
+      "videoId": "3pyAdlF1A6c",
+      "title": "Tomorrowland Belgium 2016 | Paul Kalkbrenner",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3440,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2016-07-25T10:38:15Z"
     },
     {
       "videoId": "hKPNFBxbXJE",
@@ -815,16 +815,6 @@
       "publishedAt": "2023-08-01T22:20:51Z"
     },
     {
-      "videoId": "zMW5SQPS1cY",
-      "title": "I Hate Models WE1 | Tomorrowland 2026",
-      "channel": "Tomorrowland",
-      "durationSeconds": 5426,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2026-07-28T15:00:29Z"
-    },
-    {
       "videoId": "zHAUZ02aCwo",
       "title": "Alok WE2 | Tomorrowland 2026",
       "channel": "Tomorrowland",
@@ -835,14 +825,14 @@
       "publishedAt": "2026-07-28T15:00:12Z"
     },
     {
-      "videoId": "XOA30K5uo5w",
-      "title": "Vintage Culture | Tomorrowland Winter 2024",
+      "videoId": "zMW5SQPS1cY",
+      "title": "I Hate Models WE1 | Tomorrowland 2026",
       "channel": "Tomorrowland",
-      "durationSeconds": 3545,
+      "durationSeconds": 5426,
       "groupTitle": "LIVE SET",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2024-03-25T16:00:22Z"
+      "publishedAt": "2026-07-28T15:00:29Z"
     },
     {
       "videoId": "Wp2ZDKoU_-4",
@@ -855,6 +845,26 @@
       "publishedAt": "2026-03-30T15:00:40Z"
     },
     {
+      "videoId": "XOA30K5uo5w",
+      "title": "Vintage Culture | Tomorrowland Winter 2024",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3545,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-03-25T16:00:22Z"
+    },
+    {
+      "videoId": "brvFMSz92Yo",
+      "title": "Adriatique | Tomorrowland 2022 - WE1",
+      "channel": "Tomorrowland",
+      "durationSeconds": 7273,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-08-01T16:00:34Z"
+    },
+    {
       "videoId": "72jk3iwcyRA",
       "title": "Tomorrowland Belgium 2017 | Martin Solveig",
       "channel": "Tomorrowland",
@@ -863,16 +873,6 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2017-07-29T07:29:36Z"
-    },
-    {
-      "videoId": "tg_QLGpes0k",
-      "title": "Armin van Buuren WE2 | Tomorrowland 2026",
-      "channel": "Tomorrowland",
-      "durationSeconds": 3741,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2026-07-28T15:00:26Z"
     },
     {
       "videoId": "l9WGjoizrbY",
@@ -915,16 +915,6 @@
       "publishedAt": "2024-10-15T15:00:28Z"
     },
     {
-      "videoId": "ZoWfZVVePww",
-      "title": "Paul Kalkbrenner | Tomorrowland Brasil 2023",
-      "channel": "Tomorrowland",
-      "durationSeconds": 3593,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2023-10-18T16:00:33Z"
-    },
-    {
       "videoId": "_gYlekjS6Nc",
       "title": "Symphony of Unity | Tomorrowland 2025",
       "channel": "Tomorrowland",
@@ -933,6 +923,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2025-12-24T14:00:07Z"
+    },
+    {
+      "videoId": "ZoWfZVVePww",
+      "title": "Paul Kalkbrenner | Tomorrowland Brasil 2023",
+      "channel": "Tomorrowland",
+      "durationSeconds": 3593,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2023-10-18T16:00:33Z"
     },
     {
       "videoId": "5lY_poeY_PA",
@@ -955,16 +955,6 @@
       "publishedAt": "2025-07-29T15:00:40Z"
     },
     {
-      "videoId": "__6eaOzFYK0",
-      "title": "Anyma B2B Solomun WE2 | Tomorrowland 2025",
-      "channel": "Tomorrowland",
-      "durationSeconds": 10881,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-07-29T15:42:35Z"
-    },
-    {
       "videoId": "JH0tXHFmkS8",
       "title": "Hugel WE2 | Tomorrowland 2026",
       "channel": "Tomorrowland",
@@ -973,6 +963,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-07-28T15:00:08Z"
+    },
+    {
+      "videoId": "__6eaOzFYK0",
+      "title": "Anyma B2B Solomun WE2 | Tomorrowland 2025",
+      "channel": "Tomorrowland",
+      "durationSeconds": 10881,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-07-29T15:42:35Z"
     },
     {
       "videoId": "acExYGsV2SU",
@@ -1585,16 +1585,6 @@
       "publishedAt": "2025-10-24T11:30:06Z"
     },
     {
-      "videoId": "hFfMa0Rr_bc",
-      "title": "Creamfields Chile 2024 Aftermovie",
-      "channel": "Creamfields Official Page",
-      "durationSeconds": 234,
-      "groupTitle": "AFTERMOVIE",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-03-08T11:00:54Z"
-    },
-    {
       "videoId": "j21s59X1Eew",
       "title": "Creamfields TV 2013: Hardwell Highlights & Interview",
       "channel": "Creamfields Official Page",
@@ -1703,6 +1693,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2025-10-17T16:00:06Z"
+    },
+    {
+      "videoId": "hFfMa0Rr_bc",
+      "title": "Creamfields Chile 2024 Aftermovie",
+      "channel": "Creamfields Official Page",
+      "durationSeconds": 234,
+      "groupTitle": "AFTERMOVIE",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-03-08T11:00:54Z"
     },
     {
       "videoId": "sn8dVoheESY",
@@ -2105,14 +2105,14 @@
       "publishedAt": "2024-07-04T17:00:08Z"
     },
     {
-      "videoId": "totfqH7oWmU",
-      "title": "Partyraiser vs DRS @ We Will Prevail 2021 - The Spectacle | Dominator Festival",
+      "videoId": "5Y6PUQcD5hU",
+      "title": "Billx Dominator Festival 2022 - Hell of a Ride",
       "channel": "Dominator",
-      "durationSeconds": 1677,
+      "durationSeconds": 3761,
       "groupTitle": "LIVE SET",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2021-10-18T10:00:34Z"
+      "publishedAt": "2022-09-14T14:00:01Z"
     },
     {
       "videoId": "K7jIKyOJy0o",
@@ -2985,16 +2985,6 @@
       "publishedAt": "2023-05-24T09:09:35Z"
     },
     {
-      "videoId": "A3cfnIX68_0",
-      "title": "Léon @ Château Perché Festival 2026",
-      "channel": "Perchépolis",
-      "durationSeconds": 7470,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2026-11-25T17:00:28Z"
-    },
-    {
       "videoId": "tqs0sxAdbZE",
       "title": "Natural Limit @ Château Perché 2026",
       "channel": "Perchépolis",
@@ -3003,6 +2993,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-11-25T17:00:23Z"
+    },
+    {
+      "videoId": "A3cfnIX68_0",
+      "title": "Léon @ Château Perché Festival 2026",
+      "channel": "Perchépolis",
+      "durationSeconds": 7470,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-11-25T17:00:28Z"
     },
     {
       "videoId": "Rd56mKt2dXI",
@@ -3193,6 +3193,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2016-08-02T20:10:21Z"
+    },
+    {
+      "videoId": "6SapQvr0dtA",
+      "title": "Max Dean B2B Luke Dean @ Kappa FuturFestival 2026 | Full Set",
+      "channel": "Kappa FuturFestival",
+      "durationSeconds": 5340,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2026-12-10T17:00:36Z"
     },
     {
       "videoId": "2Y9bahFQeXk",
@@ -3455,16 +3465,6 @@
       "publishedAt": "2019-08-10T23:34:35Z"
     },
     {
-      "videoId": "KYrbfJkrSRg",
-      "title": "DJ Deep b2b Zadig (NeopopTV) | NEOPOP Festival 2019",
-      "channel": "NEOPOP Festival",
-      "durationSeconds": 9991,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2019-08-11T12:10:16Z"
-    },
-    {
       "videoId": "WjU-tLyinhg",
       "title": "Heineken Anti Stage - Live Series #3 – Zadig",
       "channel": "NEOPOP Festival",
@@ -3473,6 +3473,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2024-09-19T19:09:50Z"
+    },
+    {
+      "videoId": "KYrbfJkrSRg",
+      "title": "DJ Deep b2b Zadig (NeopopTV) | NEOPOP Festival 2019",
+      "channel": "NEOPOP Festival",
+      "durationSeconds": 9991,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2019-08-11T12:10:16Z"
     },
     {
       "videoId": "KX2dCfG4C3M",
@@ -4225,16 +4235,6 @@
       "publishedAt": "2025-01-22T14:00:06Z"
     },
     {
-      "videoId": "cKqGNMdU9-w",
-      "title": "HANNAH LAING F2F DAVID LÖHLEIN | FACE 2 FACE X ROTTERDAM RAVE: ADE 2025 | HARD HOUSE & BOUNCE SET",
-      "channel": "F2F DIGITAL TV",
-      "durationSeconds": 5483,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-11-05T17:00:06Z"
-    },
-    {
       "videoId": "FthTN86C9Xg",
       "title": "CHARLEEN HERZIG F2F PARACEK | FACE 2 FACE X OST: NATUR ONE | HARD BOUNCE SET",
       "channel": "F2F DIGITAL TV",
@@ -4243,6 +4243,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-08-12T16:00:06Z"
+    },
+    {
+      "videoId": "cKqGNMdU9-w",
+      "title": "HANNAH LAING F2F DAVID LÖHLEIN | FACE 2 FACE X ROTTERDAM RAVE: ADE 2025 | HARD HOUSE & BOUNCE SET",
+      "channel": "F2F DIGITAL TV",
+      "durationSeconds": 5483,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-05T17:00:06Z"
     },
     {
       "videoId": "AjOzGyevQ5U",
@@ -4465,6 +4475,16 @@
       "publishedAt": "2023-09-20T18:04:57Z"
     },
     {
+      "videoId": "ngCR1aZZo_A",
+      "title": "Live From Earth Klub - horsegiirL | HÖR - Apr 14 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3344,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-04-14T20:21:37Z"
+    },
+    {
       "videoId": "vBQFcUTm8dA",
       "title": "FUNK TRIBU | HÖR - Feb 1 / 2023",
       "channel": "HÖR BERLIN",
@@ -4505,6 +4525,16 @@
       "publishedAt": "2023-01-06T19:00:26Z"
     },
     {
+      "videoId": "AkWFknFF7p8",
+      "title": "KlangKuenstler Joined by Sam at HÖR Berlin",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 41,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-02-15T15:00:36Z"
+    },
+    {
       "videoId": "9va7JOos9GQ",
       "title": "240 KMH - SERAFINA | HÖR - December 17 / 2024",
       "channel": "HÖR BERLIN",
@@ -4535,16 +4565,6 @@
       "publishedAt": "2025-09-16T17:05:31Z"
     },
     {
-      "videoId": "5lthiQoQiRA",
-      "title": "Herrensauna - SPFDJ / July 25 / 9pm-10pm",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3507,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2020-07-25T20:19:32Z"
-    },
-    {
       "videoId": "c3ujKbS-nmU",
       "title": "Dekmantel - Interplanetary Criminal | HÖR - Aug 5 / 2023",
       "channel": "HÖR BERLIN",
@@ -4553,16 +4573,6 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2023-09-16T11:00:34Z"
-    },
-    {
-      "videoId": "volq_3_aU_Y",
-      "title": "Goldie | HÖR - Apr 1 / 2023",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3354,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2023-04-01T18:01:47Z"
     },
     {
       "videoId": "nEL1SWIX_9k",
@@ -4595,16 +4605,6 @@
       "publishedAt": "2025-03-04T18:16:00Z"
     },
     {
-      "videoId": "ry9hngD4L6g",
-      "title": "Marlon Hoffstadt | HÖR - Feb 1 / 2023",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3379,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2023-02-01T18:00:24Z"
-    },
-    {
       "videoId": "AOzdoA35oY0",
       "title": "Adrenaline - KUKO | HÖR - October 29 / 2024",
       "channel": "HÖR BERLIN",
@@ -4625,16 +4625,6 @@
       "publishedAt": "2025-05-23T20:14:45Z"
     },
     {
-      "videoId": "zCueHvM4RCA",
-      "title": "Ogazón / September 9 / 5pm-6pm",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3613,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2020-09-09T16:06:02Z"
-    },
-    {
       "videoId": "Ah_yLfJ1b_8",
       "title": "2 years later... ¥ØU$UK€ ¥UK1MAT$U still killing it! 🔥",
       "channel": "HÖR BERLIN",
@@ -4643,16 +4633,6 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2025-01-22T12:50:25Z"
-    },
-    {
-      "videoId": "vmkGIHMgkaM",
-      "title": "XONE Exclusive - SaltySis | HÖR - October 9 / 2024",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3304,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2024-10-09T16:05:33Z"
     },
     {
       "videoId": "Bzam3IsHVzs",
@@ -4665,14 +4645,14 @@
       "publishedAt": "2025-12-19T21:36:08Z"
     },
     {
-      "videoId": "oA5pKO-l-B0",
-      "title": "Lúcia Lu | HÖR - May 25 / 2023",
+      "videoId": "vmkGIHMgkaM",
+      "title": "XONE Exclusive - SaltySis | HÖR - October 9 / 2024",
       "channel": "HÖR BERLIN",
-      "durationSeconds": 3285,
+      "durationSeconds": 3304,
       "groupTitle": "LIVE SET",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2023-05-25T19:19:20Z"
+      "publishedAt": "2024-10-09T16:05:33Z"
     },
     {
       "videoId": "75SJUGH8pwQ",
@@ -4775,6 +4755,36 @@
       "publishedAt": "2025-10-16T11:37:40Z"
     },
     {
+      "videoId": "Ehwd0vuCZAs",
+      "title": "Kulør - Courtesy | HÖR - May 16 / 2022",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3311,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2022-05-16T18:23:30Z"
+    },
+    {
+      "videoId": "qG0cTJHYTJY",
+      "title": "240 KMH - FUMI | HÖR - December 17 / 2024",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3246,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2024-12-17T19:09:04Z"
+    },
+    {
+      "videoId": "TUX_vR60RqQ",
+      "title": "The Brvtalist - Melanie Havens / February 26 / 5pm-6pm",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3603,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2020-02-27T14:15:06Z"
+    },
+    {
       "videoId": "Th79WnaHxDc",
       "title": "Spandau20 - Elli Acula | HÖR - Nov 17 / 2022",
       "channel": "HÖR BERLIN",
@@ -4785,24 +4795,14 @@
       "publishedAt": "2022-11-17T20:20:14Z"
     },
     {
-      "videoId": "SSRG2-NmdjI",
-      "title": "Nikolina at HÖR. Full set’s up in our library!",
+      "videoId": "xsh8HnvrbQ4",
+      "title": "IKKIMEL x Drunken Masters at HÖR",
       "channel": "HÖR BERLIN",
-      "durationSeconds": 41,
+      "durationSeconds": 57,
       "groupTitle": "LIVE SET",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2025-11-23T16:14:04Z"
-    },
-    {
-      "videoId": "ZtznhJ3uujs",
-      "title": "Juggling three channels 🤹‍♀️ #dj #electronicmusic #hörberlin #shorts #live",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 60,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2024-12-20T09:13:12Z"
+      "publishedAt": "2026-07-10T09:35:25Z"
     },
     {
       "videoId": "8tjwBzvo8Iw",
@@ -4815,6 +4815,16 @@
       "publishedAt": "2026-06-25T17:05:36Z"
     },
     {
+      "videoId": "SSRG2-NmdjI",
+      "title": "Nikolina at HÖR. Full set’s up in our library!",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 41,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-11-23T16:14:04Z"
+    },
+    {
       "videoId": "5hyOLrn7JlA",
       "title": "10 Years Selected - Part Time Killer B2B Cara Elizabeth | HÖR - September 24 / 2025",
       "channel": "HÖR BERLIN",
@@ -4823,16 +4833,6 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2025-09-24T16:06:03Z"
-    },
-    {
-      "videoId": "uJbQNtDPcvc",
-      "title": "AnGy KoRe B2B Gabriel Padrevita / February 24 / 5pm-6pm",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3282,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2021-02-24T17:00:28Z"
     },
     {
       "videoId": "zkO0xHTXV7I",
@@ -4855,14 +4855,14 @@
       "publishedAt": "2025-05-19T20:16:56Z"
     },
     {
-      "videoId": "KNZMHqb24qM",
-      "title": "Deborah De Luca at HÖR Berlin. Full set’s up in our library!",
+      "videoId": "ZtznhJ3uujs",
+      "title": "Juggling three channels 🤹‍♀️ #dj #electronicmusic #hörberlin #shorts #live",
       "channel": "HÖR BERLIN",
-      "durationSeconds": 27,
+      "durationSeconds": 60,
       "groupTitle": "LIVE SET",
       "scheduledHour": -1,
       "seriesKey": "",
-      "publishedAt": "2025-10-04T21:05:05Z"
+      "publishedAt": "2024-12-20T09:13:12Z"
     },
     {
       "videoId": "r6Ve47lJ-PA",
@@ -4873,6 +4873,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2023-09-17T11:00:39Z"
+    },
+    {
+      "videoId": "u1P8xe4ZYUc",
+      "title": "Euforia | HÖR - May 16 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3249,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-05-16T16:15:04Z"
     },
     {
       "videoId": "Ch0QL50wLvk",
@@ -5015,16 +5025,6 @@
       "publishedAt": "2023-09-28T08:50:38Z"
     },
     {
-      "videoId": "MtPmHkGKFko",
-      "title": "Shaleen | HÖR - December 3 / 2025",
-      "channel": "HÖR BERLIN",
-      "durationSeconds": 3305,
-      "groupTitle": "LIVE SET",
-      "scheduledHour": -1,
-      "seriesKey": "",
-      "publishedAt": "2025-12-03T21:10:17Z"
-    },
-    {
       "videoId": "O0Xivzw5N6Q",
       "title": "Chiri | HÖR - April 2 / 2026",
       "channel": "HÖR BERLIN",
@@ -5033,6 +5033,16 @@
       "scheduledHour": -1,
       "seriesKey": "",
       "publishedAt": "2026-04-02T17:20:25Z"
+    },
+    {
+      "videoId": "MtPmHkGKFko",
+      "title": "Shaleen | HÖR - December 3 / 2025",
+      "channel": "HÖR BERLIN",
+      "durationSeconds": 3305,
+      "groupTitle": "LIVE SET",
+      "scheduledHour": -1,
+      "seriesKey": "",
+      "publishedAt": "2025-12-03T21:10:17Z"
     },
     {
       "videoId": "xda6KAXJESo",
@@ -5425,6 +5435,16 @@
       "publishedAt": "2025-03-19T18:07:17Z"
     },
     {
+      "videoId": "DxhdBRMwsUs",
+      "title": "Marchas de Semana Santa y música electrónica ft. Califato ¾ | sábado histórico #084",
+      "channel": "Wololo Sound",
+      "durationSeconds": 6349,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 18,
+      "seriesKey": "sabado-historico",
+      "publishedAt": "2026-12-14T08:00:29Z"
+    },
+    {
       "videoId": "PI0JH0iEuys",
       "title": "“Estamos muy lejos de ganar mucho dinero en Oro Viejo” ft. DJ Nano | sábado histórico #083",
       "channel": "Wololo Sound",
@@ -5465,14 +5485,24 @@
       "publishedAt": "2026-11-16T08:00:08Z"
     },
     {
-      "videoId": "5nkO7MgFmN4",
-      "title": "“Muy pocos DJs de mi país tienen éxito fuera” ft. Catz ‘n Dogz | sábado histórico #079",
-      "channel": "Wololo Sound",
-      "durationSeconds": 7215,
+      "videoId": "lQzFQRu2SVA",
+      "title": "SHAKE ROOM | 4X09 | elrow, Petit Comité y el precio del éxito en la industria w/ BASTIAN BUX",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3855,
       "groupTitle": "PODCAST",
-      "scheduledHour": 18,
-      "seriesKey": "sabado-historico",
-      "publishedAt": "2026-11-09T08:00:13Z"
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-12-17T15:00:30Z"
+    },
+    {
+      "videoId": "v_K2TjOeO-I",
+      "title": "SHAKE ROOM | 4X08 | ¿La IA está DESTRUYENDO la industria musical? w/ JOSE DE MARA",
+      "channel": "Madrid EDM",
+      "durationSeconds": 3734,
+      "groupTitle": "PODCAST",
+      "scheduledHour": 20,
+      "seriesKey": "shake-room",
+      "publishedAt": "2026-12-10T15:00:07Z"
     },
     {
       "videoId": "zBntlOwfMAA",
@@ -5503,26 +5533,6 @@
       "scheduledHour": 20,
       "seriesKey": "shake-room",
       "publishedAt": "2026-11-19T15:00:14Z"
-    },
-    {
-      "videoId": "wVbyzodzt7I",
-      "title": "SHAKE ROOM | 4X04 | Abrirte camino como DJ: contactos, comunidad y constancia w/ CARLOS CHAPARRO",
-      "channel": "Madrid EDM",
-      "durationSeconds": 3024,
-      "groupTitle": "PODCAST",
-      "scheduledHour": 20,
-      "seriesKey": "shake-room",
-      "publishedAt": "2026-11-12T15:00:24Z"
-    },
-    {
-      "videoId": "u_dWKQoTMSE",
-      "title": "SHAKE ROOM | 4X03 | LO QUE ME SALE DEL PEN, una década de radio, música y recuerdos w/ DJ NEIL",
-      "channel": "Madrid EDM",
-      "durationSeconds": 3101,
-      "groupTitle": "PODCAST",
-      "scheduledHour": 20,
-      "seriesKey": "shake-room",
-      "publishedAt": "2026-11-05T15:00:14Z"
     }
   ]
 }
